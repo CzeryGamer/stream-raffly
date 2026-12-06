@@ -23,6 +23,7 @@
 - 🔓 **No login** – the app reads the public chat like a regular viewer and never writes in it. No password needed.
 - 🟩 **Kick and Twitch** – switch at the top, each platform has its own entrants.
 - 🎰 **Roulette or prize wheel** – with sounds, adjustable duration and speed.
+- ♾️ **No entrant limit** – everyone rolls past on the roulette, everyone gets a slice of the wheel (with thousands of people the slices just get thinner).
 - 👥 **Up to 5 winners at once** – several roulettes spin at the same time.
 - ♛ **Royal mode** – when a moderator or VIP comes up, the roulette stops on a golden ROYAL card and spins again.
 - ⏱ **Time to claim** – the winner has to speak up in chat; if they don't, draw again (or let it happen automatically).
