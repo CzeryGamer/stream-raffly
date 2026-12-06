@@ -6,7 +6,7 @@
 
 **Розыгрыши из чата Kick и Twitch – с рулеткой, колесом фортуны и оверлеем для OBS**
 
-[🇵🇱 Polski](README.md) · [🇬🇧 English](README.en.md) · [🇩🇪 Deutsch](README.de.md) · **🇷🇺 Русский**
+[🇵🇱 Polski](README.md) · [🇬🇧 English](README.en.md) · [🇩🇪 Deutsch](README.de.md) · **🇷🇺 Русский** · [🇹🇷 Türkçe](README.tr.md)
 
 [![Скачать](https://img.shields.io/github/v/release/CzeryGamer/stream-raffly?label=%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C&style=for-the-badge&color=53fc18&labelColor=0b140a)](https://github.com/CzeryGamer/stream-raffly/releases/latest)
 ![Windows 10/11](https://img.shields.io/badge/Windows-10%20%2F%2011-0b140a?style=for-the-badge)
@@ -31,7 +31,7 @@
 - ⌨️ **Глобальные горячие клавиши**, работающие даже в игре.
 - 📜 **История победителей** с ✓ / ✗ и поиском.
 - 🔄 **Автоматические обновления** – новая версия с GitHub ставится одним кликом.
-- 🌍 **4 языка:** Polski, English, Deutsch, Русский · темы: Зелёная, Светлая, Тёмная, Kick, Twitch.
+- 🌍 **5 языков:** Polski, English, Deutsch, Русский, Türkçe · темы: Зелёная, Светлая, Тёмная, Kick, Twitch.
 - 🎲 **Честно:** победитель выбирается надёжным генератором случайных чисел ещё до анимации.
 
 ## Скачивание и установка
