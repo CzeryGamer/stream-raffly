@@ -6,7 +6,7 @@
 
 **Losowania z czatu Kick i Twitch – z ruletką, kołem fortuny i nakładką OBS**
 
-**🇵🇱 Polski** · [🇬🇧 English](README.en.md) · [🇩🇪 Deutsch](README.de.md) · [🇷🇺 Русский](README.ru.md)
+**🇵🇱 Polski** · [🇬🇧 English](README.en.md) · [🇩🇪 Deutsch](README.de.md) · [🇷🇺 Русский](README.ru.md) · [🇹🇷 Türkçe](README.tr.md)
 
 [![Pobierz](https://img.shields.io/github/v/release/CzeryGamer/stream-raffly?label=Pobierz&style=for-the-badge&color=53fc18&labelColor=0b140a)](https://github.com/CzeryGamer/stream-raffly/releases/latest)
 ![Windows 10/11](https://img.shields.io/badge/Windows-10%20%2F%2011-0b140a?style=for-the-badge)
@@ -31,7 +31,7 @@
 - ⌨️ **Skróty klawiszowe** działające także w grze.
 - 📜 **Historia zwycięzców** z ✓ / ✗ i wyszukiwarką.
 - 🔄 **Automatyczne aktualizacje** – nowa wersja z GitHuba instaluje się jednym kliknięciem.
-- 🌍 **4 języki:** polski, English, Deutsch, Русский · motywy: Zielony, Jasny, Ciemny, Kick, Twitch.
+- 🌍 **5 języków:** polski, English, Deutsch, Русский, Türkçe · motywy: Zielony, Jasny, Ciemny, Kick, Twitch.
 - 🎲 **Uczciwie:** zwycięzca jest wybierany bezpiecznym generatorem losowym jeszcze przed animacją.
 
 ## Pobieranie i instalacja
