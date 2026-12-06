@@ -6,7 +6,7 @@
 
 **Kick & Twitch chat giveaways – with a roulette, a prize wheel and an OBS overlay**
 
-[🇵🇱 Polski](README.md) · **🇬🇧 English** · [🇩🇪 Deutsch](README.de.md) · [🇷🇺 Русский](README.ru.md)
+[🇵🇱 Polski](README.md) · **🇬🇧 English** · [🇩🇪 Deutsch](README.de.md) · [🇷🇺 Русский](README.ru.md) · [🇹🇷 Türkçe](README.tr.md)
 
 [![Download](https://img.shields.io/github/v/release/CzeryGamer/stream-raffly?label=Download&style=for-the-badge&color=53fc18&labelColor=0b140a)](https://github.com/CzeryGamer/stream-raffly/releases/latest)
 ![Windows 10/11](https://img.shields.io/badge/Windows-10%20%2F%2011-0b140a?style=for-the-badge)
@@ -31,7 +31,7 @@
 - ⌨️ **Global hotkeys** that work even in-game.
 - 📜 **Winner history** with ✓ / ✗ and search.
 - 🔄 **Automatic updates** – a new version from GitHub installs with one click.
-- 🌍 **4 languages:** Polski, English, Deutsch, Русский · themes: Green, Light, Dark, Kick, Twitch.
+- 🌍 **5 languages:** Polski, English, Deutsch, Русский, Türkçe · themes: Green, Light, Dark, Kick, Twitch.
 - 🎲 **Fair:** the winner is chosen by a secure random generator before the animation starts.
 
 ## Download and install
