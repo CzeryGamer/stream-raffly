@@ -23,6 +23,7 @@
 - 🔓 **Ohne Anmeldung** – die App liest den öffentlichen Chat wie ein normaler Zuschauer und schreibt nichts hinein. Kein Passwort nötig.
 - 🟩 **Kick und Twitch** – Umschalter oben, jede Plattform hat eigene Teilnehmer.
 - 🎰 **Roulette oder Glücksrad** – mit Sounds, einstellbarer Dauer und Geschwindigkeit.
+- ♾️ **Keine Teilnehmergrenze** – im Roulette fährt jeder vorbei, auf dem Rad hat jeder sein Feld (bei Tausenden Teilnehmern werden die Felder einfach schmaler).
 - 👥 **Bis zu 5 Gewinner gleichzeitig** – mehrere Roulettes drehen sich auf einmal.
 - ♛ **Royal-Modus** – trifft es einen Moderator oder VIP, stoppt das Roulette auf einer goldenen ROYAL-Karte und dreht sich erneut.
 - ⏱ **Zeit zum Melden** – der Gewinner muss sich im Chat melden; sonst ziehst du neu (oder automatisch).
