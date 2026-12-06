@@ -1,0 +1,19 @@
+STREAM RAFFLY 1.9.0 – WARUNKI UŻYTKOWANIA
+Copyright (c) 2026 CzeryGamer. Wszelkie prawa zastrzeżone.
+
+1. Otrzymujesz bezpłatne, niewyłączne prawo do instalowania i używania programu
+   Stream Raffly na własnych komputerach, także podczas transmisji na żywo.
+
+2. Bez pisemnej zgody autora nie wolno:
+   - sprzedawać, wynajmować ani udostępniać programu dalej jako własnego,
+   - modyfikować, dekompilować ani rozpakowywać programu w celu wykorzystania jego kodu,
+   - usuwać ani zmieniać informacji o autorze.
+
+3. Program jest dostarczany „tak jak jest”, bez gwarancji. Autor nie odpowiada
+   za szkody wynikłe z jego używania ani za przebieg losowań i nagród.
+   Za zasady giveawayu i wydanie nagród odpowiada organizator (streamer).
+
+4. Program czyta publiczny czat Kick i Twitch. Nie jest powiązany z Kick ani Twitch.
+   Kick i Twitch są znakami towarowymi ich właścicieli.
+
+Kontakt z autorem: kick.com/czerygamer
