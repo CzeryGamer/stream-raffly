@@ -23,6 +23,7 @@
 - 🔓 **Bez logowania** – aplikacja czyta publiczny czat jak zwykły widz i nic na nim nie pisze. Nie podajesz żadnego hasła.
 - 🟩 **Kick i Twitch** – przełącznik u góry, każda platforma ma swoich uczestników.
 - 🎰 **Ruletka albo koło fortuny** – z dźwiękami, regulowanym czasem i prędkością.
+- ♾️ **Bez limitu uczestników** – przez ruletkę przejeżdża każdy, na kole każdy ma swój pasek (przy tysiącach osób paski się zwężają).
 - 👥 **Do 5 zwycięzców naraz** – kilka ruletek kręci się jednocześnie.
 - ♛ **Tryb Royal** – gdy wypadnie moderator albo VIP, ruletka staje na złotej karcie ROYAL i kręci się drugi raz.
 - ⏱ **Czas na zgłoszenie** – zwycięzca musi odezwać się na czacie; jeśli nie zdąży, losujesz ponownie (albo robi to automat).
