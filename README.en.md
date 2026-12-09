@@ -111,7 +111,7 @@ You can get a theme designed just for you: your photos in the background, your l
 
 **The overlay doesn't show up in OBS.** Stream Raffly has to be running (it can be hidden in the tray). Check the address and the 1920 × 1080 size.
 
-**Where is my data?** The list, settings and history are saved on your computer. Nothing is sent anywhere – the app only connects to the Kick/Twitch chat and to GitHub to check for updates (and, when you enter a theme key, to the theme server).
+**Where is my data?** The list, settings and history are saved on your computer. Nothing is sent anywhere – the app only connects to the Kick/Twitch chat and to GitHub to check for updates (and, when you enter a theme key, to the theme server, which receives the key and your channel name).
 
 📄 The full PDF manual (Polish) is in every [release](https://github.com/CzeryGamer/stream-raffly/releases/latest) (`Instrukcja.pdf`).
 
