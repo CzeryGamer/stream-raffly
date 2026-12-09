@@ -32,6 +32,7 @@
 - 📜 **Historia zwycięzców** z ✓ / ✗ i wyszukiwarką.
 - 🔄 **Automatyczne aktualizacje** – nowa wersja z GitHuba instaluje się jednym kliknięciem.
 - 🌍 **5 języków:** polski, English, Deutsch, Русский, Türkçe · motywy: Zielony, Jasny, Ciemny, Kick, Twitch.
+- ⭐ **Własny motyw streamera** – motyw zrobiony specjalnie dla Ciebie (Twoje zdjęcia, logo, kolory, napis dla zwycięzcy), aktywowany jednorazowym kluczem.
 - 🎲 **Uczciwie:** zwycięzca jest wybierany bezpiecznym generatorem losowym jeszcze przed animacją.
 
 ## Pobieranie i instalacja
@@ -90,6 +91,18 @@ Kolory kart: 🟥 właściciel kanału · 🟨 subskrybent · 🟩 moderator · 
 
 <br clear="right">
 
+## Własny motyw streamera (na klucz)
+
+<div align="center"><img src="docs/motyw-streamera.png" width="860" alt="Motyw streamera"></div>
+
+Możesz mieć motyw zaprojektowany specjalnie dla Ciebie: Twoje zdjęcia w tle, logo w nagłówku i w środku koła, Twoje kolory i własny napis nad zwycięzcą – w aplikacji i w nakładce OBS.
+
+1. Dostajesz klucz, np. `ABCD-EFGH-JKLM`.
+2. W liście motywów (prawy górny róg) wybierz **🔑 Wpisz klucz motywu…**, wpisz klucz i kliknij **Aktywuj**.
+3. Motyw od razu się włącza i zostaje u Ciebie na stałe jako **⭐ nazwa** – możesz przełączać się między nim a zwykłymi motywami.
+
+> 🔑 Każdy klucz działa **tylko raz** – po użyciu serwer go unieważnia, więc nie zadziała ponownie na żadnym komputerze. Chcesz własny motyw? Napisz na [kick.com/czerygamer](https://kick.com/czerygamer).
+
 ## Najczęstsze pytania
 
 **Czy muszę podawać hasło?** Nie. Aplikacja czyta tylko publiczny czat.
@@ -98,7 +111,7 @@ Kolory kart: 🟥 właściciel kanału · 🟨 subskrybent · 🟩 moderator · 
 
 **Nakładka nie pojawia się w OBS.** Stream Raffly musi być włączony (może być schowany przy zegarze). Sprawdź adres i rozmiar 1920 × 1080.
 
-**Gdzie są moje dane?** Lista, ustawienia i historia zapisują się na Twoim komputerze. Nic nie jest wysyłane na zewnątrz – aplikacja łączy się tylko z czatem Kick/Twitch i z GitHubem, żeby sprawdzić aktualizacje.
+**Gdzie są moje dane?** Lista, ustawienia i historia zapisują się na Twoim komputerze. Nic nie jest wysyłane na zewnątrz – aplikacja łączy się tylko z czatem Kick/Twitch i z GitHubem, żeby sprawdzić aktualizacje (a przy wpisaniu klucza motywu – z serwerem motywów).
 
 📄 Pełna instrukcja w PDF jest w każdym [wydaniu](https://github.com/CzeryGamer/stream-raffly/releases/latest) (plik `Instrukcja.pdf`).
 
