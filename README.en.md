@@ -62,6 +62,7 @@ In the left panel, section **App & OBS**, there are three addresses (copy them w
 |---|---|
 | **Overlay: roulette + winner** | *Sources → + → Browser*, paste the address, size **1920 × 1080**. Transparent background – visible only during a draw. |
 | **Entry counter** | A separate “Browser” source, size **600 × 140**. |
+| **OBS bar** | A separate “Browser” source **1920 × 1080** above your game: a slide-in bar with the prize, entry status, participant count and the winner. You choose where it slides in from (bottom / top / left / right), the distance from the edge and when it shows (always, every X minutes for Y seconds, while entries are open, manually). |
 | **Control panel** | *Docks → Custom Browser Docks* – Start, Draw, Redraw, Close without leaving OBS. |
 
 > ⚠️ The control panel address contains a secret key – don't show it on stream.
@@ -78,6 +79,7 @@ They work in any program (also in-game) and while the app is hidden in the tray:
 | `Ctrl+Alt+F6` | draw |
 | `Ctrl+Alt+F7` | draw again |
 | `Ctrl+Alt+F8` | close the winner window |
+| `Ctrl+Alt+F9` | show the OBS bar |
 
 Change them in the **Keyboard shortcuts** section: click a hotkey and press the new keys.
 
