@@ -62,6 +62,7 @@ W lewym panelu, w sekcji **Aplikacja i OBS**, są trzy adresy (kopiujesz je przy
 |---|---|
 | **Nakładka: ruletka + zwycięzca** | *Źródła → + → Przeglądarka*, wklej adres, rozmiar **1920 × 1080**. Tło jest przezroczyste – widać ją tylko w czasie losowania. |
 | **Licznik zapisów** | Osobne źródło „Przeglądarka”, rozmiar **600 × 140**. |
+| **Pasek OBS** | Osobne źródło „Przeglądarka” **1920 × 1080** nad grą: wysuwany pasek z nagrodą („Do wygrania”), stanem zapisów, liczbą osób i zwycięzcą. Ustawiasz, skąd się wysuwa (dół / góra / lewa / prawa), odstęp od krawędzi i kiedy się pokazuje (zawsze, co X minut na Y sekund, gdy zapisy są otwarte, ręcznie). |
 | **Panel sterowania** | *Doki → Własne doki przeglądarki* – Start, Losuj, Losuj ponownie, Zamknij bez wychodzenia z OBS. |
 
 > ⚠️ Adres panelu sterowania zawiera tajny klucz – nie pokazuj go na streamie.
@@ -78,6 +79,7 @@ Działają w każdym programie (także w grze) i gdy aplikacja jest schowana prz
 | `Ctrl+Alt+F6` | losuj |
 | `Ctrl+Alt+F7` | losuj ponownie |
 | `Ctrl+Alt+F8` | zamknij okno zwycięzcy |
+| `Ctrl+Alt+F9` | pokaż pasek OBS |
 
 Zmienisz je w sekcji **Skróty klawiszowe**: kliknij skrót i naciśnij nowe klawisze.
 
