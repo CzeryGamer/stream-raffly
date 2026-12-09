@@ -32,6 +32,7 @@
 - 📜 **Kazanan geçmişi** – ✓ / ✗ işaretleri ve arama ile.
 - 🔄 **Otomatik güncellemeler** – GitHub'daki yeni sürüm tek tıkla kurulur.
 - 🌍 **5 dil:** Polski, English, Deutsch, Русский, Türkçe · temalar: Yeşil, Açık, Koyu, Kick, Twitch.
+- ⭐ **Kendi yayıncı temanız** – size özel hazırlanmış bir tema (fotoğraflarınız, logonuz, renkleriniz, kazanan yazısı), tek kullanımlık bir anahtarla açılır.
 - 🎲 **Adil:** kazanan, animasyon başlamadan önce güvenli bir rastgele sayı üreteciyle seçilir.
 
 ## İndirme ve kurulum
@@ -91,6 +92,18 @@ Kart renkleri: 🟥 kanal sahibi · 🟨 abone · 🟩 moderatör · 🩷 VIP ·
 
 <br clear="right">
 
+## Kendi yayıncı temanız (anahtarla)
+
+<div align="center"><img src="docs/motyw-streamera.png" width="860" alt="Yayıncı teması"></div>
+
+Size özel tasarlanmış bir tema alabilirsiniz: arka planda fotoğraflarınız, başlıkta ve çarkın ortasında logonuz, kendi renkleriniz ve kazananın üzerinde kendi yazınız – uygulamada ve OBS katmanında.
+
+1. Bir anahtar alırsınız, örn. `ABCD-EFGH-JKLM`.
+2. Tema listesinde (sağ üst köşe) **🔑 Tema anahtarı gir…** seçeneğini seçin, anahtarı yazın ve **Etkinleştir**'e tıklayın.
+3. Tema hemen açılır ve **⭐ ad** olarak kalıcı olarak sizde kalır – normal temalarla arasında geçiş yapabilirsiniz.
+
+> 🔑 Her anahtar **yalnızca bir kez** çalışır – kullanıldıktan sonra sunucu onu geçersiz kılar, bu yüzden hiçbir bilgisayarda tekrar çalışmaz. Kendi temanızı mı istiyorsunuz? [kick.com/czerygamer](https://kick.com/czerygamer) üzerinden yazın.
+
 ## SSS
 
 **Şifre girmem gerekiyor mu?** Hayır. Uygulama yalnızca herkese açık sohbeti okur.
@@ -99,7 +112,7 @@ Kart renkleri: 🟥 kanal sahibi · 🟨 abone · 🟩 moderatör · 🩷 VIP ·
 
 **Katman OBS'de görünmüyor.** Stream Raffly çalışıyor olmalı (tepside gizli olabilir). Adresi ve 1920 × 1080 boyutunu kontrol edin.
 
-**Verilerim nerede?** Liste, ayarlar ve geçmiş bilgisayarınızda saklanır. Hiçbir yere gönderilmez – uygulama yalnızca Kick/Twitch sohbetine ve güncellemeleri denetlemek için GitHub'a bağlanır.
+**Verilerim nerede?** Liste, ayarlar ve geçmiş bilgisayarınızda saklanır. Hiçbir yere gönderilmez – uygulama yalnızca Kick/Twitch sohbetine ve güncellemeleri denetlemek için GitHub'a (tema anahtarı girildiğinde ise tema sunucusuna) bağlanır.
 
 📄 Tam PDF kılavuzu (Lehçe) her [sürümde](https://github.com/CzeryGamer/stream-raffly/releases/latest) bulunur (`Instrukcja.pdf`).
 
