@@ -63,6 +63,7 @@ Sol paneldeki **Uygulama ve OBS** bölümünde üç adres vardır (📋 ile kopy
 |---|---|
 | **Katman: rulet + kazanan** | *Kaynaklar → + → Tarayıcı*, adresi yapıştırın, boyut **1920 × 1080**. Arka plan saydamdır – yalnızca çekiliş sırasında görünür. |
 | **Katılım sayacı** | Ayrı bir “Tarayıcı” kaynağı, boyut **600 × 140**. |
+| **OBS çubuğu** | Oyunun üstünde ayrı bir “Tarayıcı” kaynağı **1920 × 1080**: ödül, katılım durumu, katılımcı sayısı ve kazananla kayan bir çubuk. Nereden kayacağını (alt / üst / sol / sağ), kenardan uzaklığı ve ne zaman görüneceğini (her zaman, her X dakikada Y saniye, katılım açıkken, elle) siz seçersiniz. |
 | **Kontrol paneli** | *Yuvalar → Özel Tarayıcı Yuvaları* – OBS'den çıkmadan Başlat, Çek, Yeniden çek, Kapat. |
 
 > ⚠️ Kontrol paneli adresi gizli bir anahtar içerir – yayında göstermeyin.
@@ -79,6 +80,7 @@ Her programda (oyunda da) ve uygulama sistem tepsisinde gizliyken çalışır:
 | `Ctrl+Alt+F6` | çek |
 | `Ctrl+Alt+F7` | yeniden çek |
 | `Ctrl+Alt+F8` | kazanan penceresini kapat |
+| `Ctrl+Alt+F9` | OBS çubuğunu göster |
 
 **Klavye kısayolları** bölümünden değiştirin: bir kısayola tıklayın ve yeni tuşlara basın.
 
