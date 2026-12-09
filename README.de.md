@@ -62,6 +62,7 @@ Im linken Bereich, Abschnitt **App & OBS**, findest du drei Adressen (Kopieren m
 |---|---|
 | **Overlay: Roulette + Gewinner** | *Quellen → + → Browser*, Adresse einfügen, Größe **1920 × 1080**. Transparenter Hintergrund – nur während der Ziehung sichtbar. |
 | **Teilnehmerzähler** | Eigene „Browser“-Quelle, Größe **600 × 140**. |
+| **OBS-Leiste** | Eigene „Browser“-Quelle **1920 × 1080** über dem Spiel: einfahrende Leiste mit Preis, Teilnahme-Status, Teilnehmerzahl und Gewinner. Du wählst, von wo sie einfährt (unten / oben / links / rechts), den Abstand zum Rand und wann sie erscheint (immer, alle X Minuten für Y Sekunden, während die Teilnahme offen ist, manuell). |
 | **Steuerpanel** | *Docks → Benutzerdefinierte Browser-Docks* – Start, Ziehen, Neu ziehen, Schließen ohne OBS zu verlassen. |
 
 > ⚠️ Die Adresse des Steuerpanels enthält einen geheimen Schlüssel – nicht im Stream zeigen.
@@ -78,6 +79,7 @@ Sie funktionieren in jedem Programm (auch im Spiel) und wenn die App im Infobere
 | `Ctrl+Alt+F6` | ziehen |
 | `Ctrl+Alt+F7` | neu ziehen |
 | `Ctrl+Alt+F8` | Gewinnerfenster schließen |
+| `Ctrl+Alt+F9` | OBS-Leiste zeigen |
 
 Ändern im Abschnitt **Tastenkürzel**: Kürzel anklicken und neue Tasten drücken.
 
