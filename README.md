@@ -111,7 +111,7 @@ Możesz mieć motyw zaprojektowany specjalnie dla Ciebie: Twoje zdjęcia w tle, 
 
 **Nakładka nie pojawia się w OBS.** Stream Raffly musi być włączony (może być schowany przy zegarze). Sprawdź adres i rozmiar 1920 × 1080.
 
-**Gdzie są moje dane?** Lista, ustawienia i historia zapisują się na Twoim komputerze. Nic nie jest wysyłane na zewnątrz – aplikacja łączy się tylko z czatem Kick/Twitch i z GitHubem, żeby sprawdzić aktualizacje (a przy wpisaniu klucza motywu – z serwerem motywów).
+**Gdzie są moje dane?** Lista, ustawienia i historia zapisują się na Twoim komputerze. Nic nie jest wysyłane na zewnątrz – aplikacja łączy się tylko z czatem Kick/Twitch i z GitHubem, żeby sprawdzić aktualizacje (a przy wpisaniu klucza motywu – z serwerem motywów, który dostaje klucz i nazwę Twojego kanału).
 
 📄 Pełna instrukcja w PDF jest w każdym [wydaniu](https://github.com/CzeryGamer/stream-raffly/releases/latest) (plik `Instrukcja.pdf`).
 
