@@ -32,6 +32,7 @@
 - 📜 **Gewinnerverlauf** mit ✓ / ✗ und Suche.
 - 🔄 **Automatische Updates** – eine neue Version von GitHub wird mit einem Klick installiert.
 - 🌍 **5 Sprachen:** Polski, English, Deutsch, Русский, Türkçe · Designs: Grün, Hell, Dunkel, Kick, Twitch.
+- ⭐ **Eigenes Streamer-Theme** – ein Theme nur für dich (deine Fotos, Logo, Farben, Gewinner-Schriftzug), freigeschaltet mit einem einmaligen Schlüssel.
 - 🎲 **Fair:** der Gewinner wird vor der Animation mit einem sicheren Zufallsgenerator bestimmt.
 
 ## Download und Installation
@@ -90,6 +91,18 @@ Kartenfarben: 🟥 Kanalinhaber · 🟨 Abonnent · 🟩 Moderator · 🩷 VIP �
 
 <br clear="right">
 
+## Eigenes Streamer-Theme (mit Schlüssel)
+
+<div align="center"><img src="docs/motyw-streamera.png" width="860" alt="Streamer-Theme"></div>
+
+Du kannst ein Theme bekommen, das nur für dich gestaltet ist: deine Fotos im Hintergrund, dein Logo im Kopfbereich und in der Mitte des Glücksrads, deine Farben und ein eigener Schriftzug über dem Gewinner – in der App und im OBS-Overlay.
+
+1. Du bekommst einen Schlüssel, z. B. `ABCD-EFGH-JKLM`.
+2. Wähle in der Theme-Liste (oben rechts) **🔑 Theme-Schlüssel eingeben…**, gib den Schlüssel ein und klicke auf **Aktivieren**.
+3. Das Theme wird sofort aktiv und bleibt dauerhaft bei dir als **⭐ Name** – du kannst zwischen ihm und den normalen Themes wechseln.
+
+> 🔑 Jeder Schlüssel funktioniert **nur einmal** – nach der Nutzung macht ihn der Server ungültig, er funktioniert also auf keinem Computer erneut. Du willst ein eigenes Theme? Schreib an [kick.com/czerygamer](https://kick.com/czerygamer).
+
 ## Häufige Fragen
 
 **Muss ich ein Passwort eingeben?** Nein. Die App liest nur den öffentlichen Chat.
@@ -98,7 +111,7 @@ Kartenfarben: 🟥 Kanalinhaber · 🟨 Abonnent · 🟩 Moderator · 🩷 VIP �
 
 **Das Overlay erscheint nicht in OBS.** Stream Raffly muss laufen (darf im Infobereich versteckt sein). Adresse und Größe 1920 × 1080 prüfen.
 
-**Wo sind meine Daten?** Liste, Einstellungen und Verlauf werden auf deinem Computer gespeichert. Nichts wird weitergegeben – die App verbindet sich nur mit dem Kick-/Twitch-Chat und mit GitHub, um nach Updates zu suchen.
+**Wo sind meine Daten?** Liste, Einstellungen und Verlauf werden auf deinem Computer gespeichert. Nichts wird weitergegeben – die App verbindet sich nur mit dem Kick-/Twitch-Chat und mit GitHub, um nach Updates zu suchen (und beim Eingeben eines Theme-Schlüssels mit dem Theme-Server).
 
 📄 Die vollständige PDF-Anleitung (Polnisch) liegt jedem [Release](https://github.com/CzeryGamer/stream-raffly/releases/latest) bei (`Instrukcja.pdf`).
 
