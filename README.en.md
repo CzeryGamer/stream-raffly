@@ -32,6 +32,7 @@
 - 📜 **Winner history** with ✓ / ✗ and search.
 - 🔄 **Automatic updates** – a new version from GitHub installs with one click.
 - 🌍 **5 languages:** Polski, English, Deutsch, Русский, Türkçe · themes: Green, Light, Dark, Kick, Twitch.
+- ⭐ **Your own streamer theme** – a theme made just for you (your photos, logo, colours, winner caption), unlocked with a one-time key.
 - 🎲 **Fair:** the winner is chosen by a secure random generator before the animation starts.
 
 ## Download and install
@@ -90,6 +91,18 @@ Card colours: 🟥 channel owner · 🟨 subscriber · 🟩 moderator · 🩷 VI
 
 <br clear="right">
 
+## Your own streamer theme (with a key)
+
+<div align="center"><img src="docs/motyw-streamera.png" width="860" alt="Streamer theme"></div>
+
+You can get a theme designed just for you: your photos in the background, your logo in the header and in the middle of the wheel, your colours and your own caption above the winner – in the app and in the OBS overlay.
+
+1. You get a key, e.g. `ABCD-EFGH-JKLM`.
+2. In the theme list (top-right corner) choose **🔑 Enter theme key…**, type the key and click **Activate**.
+3. The theme switches on right away and stays with you for good as **⭐ name** – you can switch between it and the regular themes.
+
+> 🔑 Each key works **only once** – after use the server invalidates it, so it won't work again on any computer. Want your own theme? Write to [kick.com/czerygamer](https://kick.com/czerygamer).
+
 ## FAQ
 
 **Do I need to enter a password?** No. The app only reads the public chat.
@@ -98,7 +111,7 @@ Card colours: 🟥 channel owner · 🟨 subscriber · 🟩 moderator · 🩷 VI
 
 **The overlay doesn't show up in OBS.** Stream Raffly has to be running (it can be hidden in the tray). Check the address and the 1920 × 1080 size.
 
-**Where is my data?** The list, settings and history are saved on your computer. Nothing is sent anywhere – the app only connects to the Kick/Twitch chat and to GitHub to check for updates.
+**Where is my data?** The list, settings and history are saved on your computer. Nothing is sent anywhere – the app only connects to the Kick/Twitch chat and to GitHub to check for updates (and, when you enter a theme key, to the theme server).
 
 📄 The full PDF manual (Polish) is in every [release](https://github.com/CzeryGamer/stream-raffly/releases/latest) (`Instrukcja.pdf`).
 
