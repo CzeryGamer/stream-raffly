@@ -112,7 +112,7 @@ Size özel tasarlanmış bir tema alabilirsiniz: arka planda fotoğraflarınız,
 
 **Katman OBS'de görünmüyor.** Stream Raffly çalışıyor olmalı (tepside gizli olabilir). Adresi ve 1920 × 1080 boyutunu kontrol edin.
 
-**Verilerim nerede?** Liste, ayarlar ve geçmiş bilgisayarınızda saklanır. Hiçbir yere gönderilmez – uygulama yalnızca Kick/Twitch sohbetine ve güncellemeleri denetlemek için GitHub'a (tema anahtarı girildiğinde ise tema sunucusuna) bağlanır.
+**Verilerim nerede?** Liste, ayarlar ve geçmiş bilgisayarınızda saklanır. Hiçbir yere gönderilmez – uygulama yalnızca Kick/Twitch sohbetine ve güncellemeleri denetlemek için GitHub'a (tema anahtarı girildiğinde ise anahtarı ve kanal adınızı alan tema sunucusuna) bağlanır.
 
 📄 Tam PDF kılavuzu (Lehçe) her [sürümde](https://github.com/CzeryGamer/stream-raffly/releases/latest) bulunur (`Instrukcja.pdf`).
 
