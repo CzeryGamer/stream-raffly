@@ -8,6 +8,8 @@
 
 [🇵🇱 Polski](README.md) · [🇬🇧 English](README.en.md) · [🇩🇪 Deutsch](README.de.md) · [🇷🇺 Русский](README.ru.md) · **🇹🇷 Türkçe**
 
+<a href="https://apps.microsoft.com/detail/9P90PWKKS9RR"><img src="https://get.microsoft.com/images/tr%20dark.svg" width="220" alt="Microsoft Store'dan indirin"></a>
+
 [![İndir](https://img.shields.io/github/v/release/CzeryGamer/stream-raffly?label=%C4%B0ndir&style=for-the-badge&color=53fc18&labelColor=0b140a)](https://github.com/CzeryGamer/stream-raffly/releases/latest)
 ![Windows 10/11](https://img.shields.io/badge/Windows-10%20%2F%2011-0b140a?style=for-the-badge)
 [![Kick](https://img.shields.io/badge/kick.com-czerygamer-53fc18?style=for-the-badge&labelColor=0b140a)](https://kick.com/czerygamer)
@@ -36,6 +38,12 @@
 - 🎲 **Adil:** kazanan, animasyon başlamadan önce güvenli bir rastgele sayı üreteciyle seçilir.
 
 ## İndirme ve kurulum
+
+### ✅ Önerilen: Microsoft Store
+
+**[Stream Raffly'yi Microsoft Store'dan indirin](https://apps.microsoft.com/detail/9P90PWKKS9RR)** – tek tıkla kurulur. Uygulama Microsoft tarafından doğrulanmış ve imzalanmıştır, bu yüzden **Windows uyarısı çıkmaz** ve güncellemeler Store üzerinden otomatik yüklenir.
+
+### Veya: GitHub'dan kurulum dosyası
 
 1. **[En son sürümü](https://github.com/CzeryGamer/stream-raffly/releases/latest)** açın ve **`Stream-Raffly-Setup-….exe`** dosyasını indirin.
 2. Çalıştırın. Windows *“Windows bilgisayarınızı korudu”* uyarısı gösterebilir – kurulum dosyasının ücretli dijital imzası yoktur. **Ek bilgi → Yine de çalıştır**'a tıklayın.
