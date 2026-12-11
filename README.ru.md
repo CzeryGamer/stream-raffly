@@ -8,6 +8,8 @@
 
 [🇵🇱 Polski](README.md) · [🇬🇧 English](README.en.md) · [🇩🇪 Deutsch](README.de.md) · **🇷🇺 Русский** · [🇹🇷 Türkçe](README.tr.md)
 
+<a href="https://apps.microsoft.com/detail/9P90PWKKS9RR"><img src="https://get.microsoft.com/images/ru%20dark.svg" width="220" alt="Скачать из Microsoft Store"></a>
+
 [![Скачать](https://img.shields.io/github/v/release/CzeryGamer/stream-raffly?label=%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C&style=for-the-badge&color=53fc18&labelColor=0b140a)](https://github.com/CzeryGamer/stream-raffly/releases/latest)
 ![Windows 10/11](https://img.shields.io/badge/Windows-10%20%2F%2011-0b140a?style=for-the-badge)
 [![Kick](https://img.shields.io/badge/kick.com-czerygamer-53fc18?style=for-the-badge&labelColor=0b140a)](https://kick.com/czerygamer)
@@ -36,6 +38,12 @@
 - 🎲 **Честно:** победитель выбирается надёжным генератором случайных чисел ещё до анимации.
 
 ## Скачивание и установка
+
+### ✅ Рекомендуем: Microsoft Store
+
+**[Скачать Stream Raffly из Microsoft Store](https://apps.microsoft.com/detail/9P90PWKKS9RR)** – установка в один клик. Приложение проверено и подписано Microsoft, поэтому **никаких предупреждений Windows не будет**, а обновления устанавливаются автоматически через Store.
+
+### Или: установщик с GitHub
 
 1. Откройте **[последний релиз](https://github.com/CzeryGamer/stream-raffly/releases/latest)** и скачайте **`Stream-Raffly-Setup-….exe`**.
 2. Запустите его. Windows может показать *«Система Windows защитила ваш компьютер»* – у установщика нет платной цифровой подписи. Нажмите **Подробнее → Выполнить в любом случае**.
