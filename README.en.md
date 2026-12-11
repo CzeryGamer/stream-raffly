@@ -8,6 +8,8 @@
 
 [🇵🇱 Polski](README.md) · **🇬🇧 English** · [🇩🇪 Deutsch](README.de.md) · [🇷🇺 Русский](README.ru.md) · [🇹🇷 Türkçe](README.tr.md)
 
+<a href="https://apps.microsoft.com/detail/9P90PWKKS9RR"><img src="https://get.microsoft.com/images/en-us%20dark.svg" width="220" alt="Get it from Microsoft Store"></a>
+
 [![Download](https://img.shields.io/github/v/release/CzeryGamer/stream-raffly?label=Download&style=for-the-badge&color=53fc18&labelColor=0b140a)](https://github.com/CzeryGamer/stream-raffly/releases/latest)
 ![Windows 10/11](https://img.shields.io/badge/Windows-10%20%2F%2011-0b140a?style=for-the-badge)
 [![Kick](https://img.shields.io/badge/kick.com-czerygamer-53fc18?style=for-the-badge&labelColor=0b140a)](https://kick.com/czerygamer)
@@ -36,6 +38,12 @@
 - 🎲 **Fair:** the winner is chosen by a secure random generator before the animation starts.
 
 ## Download and install
+
+### ✅ Recommended: Microsoft Store
+
+**[Get Stream Raffly from the Microsoft Store](https://apps.microsoft.com/detail/9P90PWKKS9RR)** – click **Get** and you're done. The app is verified and signed by Microsoft, so **there is no Windows warning**, and updates install automatically through the Store.
+
+### Or: installer from GitHub
 
 1. Open the **[latest release](https://github.com/CzeryGamer/stream-raffly/releases/latest)** and download **`Stream-Raffly-Setup-….exe`**.
 2. Run it. Windows may show *“Windows protected your PC”* – the installer has no paid code signature. Click **More info → Run anyway**.
