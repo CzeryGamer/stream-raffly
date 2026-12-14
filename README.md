@@ -22,7 +22,7 @@
 
 **Stream Raffly** to darmowa aplikacja na Windows do giveawayów na streamie. Widzowie wpisują na czacie słowo (np. `!giveaway`), a Ty jednym kliknięciem losujesz zwycięzcę z efektowną animacją – w aplikacji i na streamie w OBS.
 
-- 🔓 **Bez logowania** – aplikacja czyta publiczny czat jak zwykły widz i nic na nim nie pisze. Nie podajesz żadnego hasła.
+- 🔓 **Losowania bez logowania** – aplikacja czyta publiczny czat jak zwykły widz. Nie podajesz żadnego hasła. Bot na czacie jest opcjonalny.
 - 🟩 **Kick i Twitch** – przełącznik u góry, każda platforma ma swoich uczestników.
 - 🎰 **Ruletka albo koło fortuny** – z dźwiękami, regulowanym czasem i prędkością.
 - ♾️ **Bez limitu uczestników** – przez ruletkę przejeżdża każdy, na kole każdy ma swój pasek (przy tysiącach osób paski się zwężają).
@@ -35,6 +35,8 @@
 - 🔄 **Automatyczne aktualizacje** – nowa wersja z GitHuba instaluje się jednym kliknięciem.
 - 🌍 **5 języków:** polski, English, Deutsch, Русский, Türkçe · motywy: Zielony, Jasny, Ciemny, Kick, Twitch.
 - ⭐ **Własny motyw streamera** – motyw zrobiony specjalnie dla Ciebie (Twoje zdjęcia, logo, kolory, napis dla zwycięzcy), aktywowany jednorazowym kluczem.
+- 🤖 **Bot na czacie (Kick i Twitch)** – po połączeniu kanału ogłasza zapisy i zwycięzców jako **StreamRaffly**, a w zakładce **Widgety** masz komendy czatu, timery i dźwięki za punkty kanału (także w OBS).
+- 💎 **Stream Raffly PRO** – do 50 dźwięków za punkty kanału i losowanie nagród za punkty kanału. [Więcej ↓](#pro)
 - 🎲 **Uczciwie:** zwycięzca jest wybierany bezpiecznym generatorem losowym jeszcze przed animacją.
 
 ## Pobieranie i instalacja
@@ -101,6 +103,73 @@ Kolory kart: 🟥 właściciel kanału · 🟨 subskrybent · 🟩 moderator · 
 
 <br clear="right">
 
+<a id="pro"></a>
+## Bot na czacie, Widgety i PRO (nowość w 1.12)
+
+### 1. Połącz bota
+
+<img src="docs/bot.png" width="260" align="right" alt="Bot na czacie">
+
+1. Otwórz zakładkę **Aplikacja** (⚙️) → sekcja **Bot na czacie Kick** (albo Twitch – zależnie od platformy wybranej u góry).
+2. Kliknij **Połącz z Kick** / **Połącz z Twitch** i zaloguj się na stronie Kick/Twitch. Aplikacja nie widzi Twojego hasła.
+3. Dodaj bota jako moderatora – wpisz na swoim czacie `/mod StreamRaffly`. Bez tego czat z ograniczeniami (np. tylko dla obserwujących) może blokować jego wiadomości. Gdy bot jest moderatorem, aplikacja pokaże zielone ✓.
+4. Kliknij **Wyślij test** – na czacie pojawi się wiadomość od **StreamRaffly**.
+
+Bot ogłasza start i koniec zapisów oraz zwycięzców. Przełącznik **Bot pisze na czacie** wyłącza wszystkie jego wiadomości (np. gdy wolisz innego bota).
+
+<br clear="right">
+
+### 2. Dźwięki za punkty kanału
+
+<div align="center"><img src="docs/dzwieki.png" width="860" alt="Dźwięki za punkty kanału"></div>
+
+1. **Widgety** (🧩) → **Dźwięki** → **+ Dodaj dźwięki** i wybierz pliki MP3/WAV/OGG.
+2. Ustaw nazwę nagrody i cenę w punktach, potem kliknij **Wyślij nagrody na Kick/Twitch**. Aplikacja sama utworzy nagrody na Twoim kanale.
+3. Widz odbiera nagrodę – dźwięk gra w aplikacji albo w OBS. Żeby widzowie zawsze go słyszeli, dodaj w OBS źródło **Przeglądarka** z adresem `…/dzwieki` i zaznacz **Steruj dźwiękiem przez OBS**.
+
+Za darmo masz 5 dźwięków, z PRO – do 50.
+
+### 3. Komendy i timery
+
+<div align="center"><img src="docs/komendy.png" width="860" alt="Komendy czatu"></div>
+
+- **Komendy:** widz wpisuje np. `!discord`, a bot odpowiada Twoim tekstem. `{user}` wstawia nick widza. Możesz ustawić przerwę między odpowiedziami i „tylko moderatorzy”.
+- **Timery:** bot co X minut pisze wiadomość – ale tylko wtedy, gdy na czacie było co najmniej Y wiadomości (nie spamuje pustego czatu).
+
+<div align="center"><img src="docs/timery.png" width="860" alt="Timery"></div>
+
+### 4. Losowanie za punkty kanału (PRO)
+
+<div align="center"><img src="docs/losowanie-za-punkty.png" width="860" alt="Losowanie za punkty kanału"></div>
+
+1. **Widgety** → **Losowanie za punkty** → ustaw tytuł nagrody, cenę i czas kręcenia.
+2. Dodaj przedmioty: obrazek (kliknij kwadrat), nazwę, szansę w % i kolor. Suma szans musi wynosić 100%.
+3. Kliknij **▶ Testuj losowanie**, żeby zobaczyć animację, a potem **Wyślij nagrody na Kick/Twitch**.
+4. W OBS dodaj źródło **Przeglądarka** z adresem `…/skrzynka` (1920 × 1080). Gdy widz odbierze nagrodę, na streamie kręci się pasek z nagrodami, a bot gratuluje na czacie. Wygrane trafiają do **Historii wygranych**, gdzie odhaczasz, co już wydałeś.
+
+<div align="center"><img src="docs/obs-losowanie.png" width="860" alt="Losowanie w OBS"><br><img src="docs/obs-wynik.png" width="640" alt="Wynik losowania w OBS"></div>
+
+### 5. Stream Raffly PRO
+
+<img src="docs/pro.png" width="320" align="right" alt="Stream Raffly PRO">
+
+| | Za darmo | PRO |
+|---|---|---|
+| Losowania, nakładki OBS, Stream Deck, skróty | ✅ | ✅ |
+| Bot, komendy, timery | ✅ | ✅ |
+| Dźwięki za punkty kanału | 5 | do 50 |
+| Losowanie za punkty kanału | – | ✅ |
+
+**PRO kosztuje 2,99 $ miesięcznie albo 24,99 $ rocznie** (−30%). Kupisz je w aplikacji przyciskiem **Odblokuj wszystkie funkcje PRO**. Płatność obsługuje Polar.sh.
+
+- PRO przypisuje się do połączonego kanału i działa na każdym komputerze, gdy połączysz ten kanał.
+- Włącza się samo zaraz po zapłacie.
+- Subskrypcję anulujesz w każdej chwili w panelu klienta Polar (link w mailu z potwierdzeniem).
+
+> ℹ️ Na Twitchu nagrody za punkty kanału ma tylko kanał z Affiliate albo Partner.
+
+<br clear="right">
+
 ## Własny motyw streamera (na klucz)
 
 <div align="center"><img src="docs/motyw-streamera.png" width="860" alt="Motyw streamera"></div>
@@ -115,13 +184,13 @@ Możesz mieć motyw zaprojektowany specjalnie dla Ciebie: Twoje zdjęcia w tle, 
 
 ## Najczęstsze pytania
 
-**Czy muszę podawać hasło?** Nie. Aplikacja czyta tylko publiczny czat.
+**Czy muszę podawać hasło?** Nie. Losowania działają na publicznym czacie. Bota łączysz, logując się na stronie Kick/Twitch – aplikacja nie widzi hasła.
 
 **Nie łączy się z kanałem.** Sprawdź pisownię nazwy kanału, wybraną platformę i internet.
 
 **Nakładka nie pojawia się w OBS.** Stream Raffly musi być włączony (może być schowany przy zegarze). Sprawdź adres i rozmiar 1920 × 1080.
 
-**Gdzie są moje dane?** Lista, ustawienia i historia zapisują się na Twoim komputerze. Nic nie jest wysyłane na zewnątrz – aplikacja łączy się tylko z czatem Kick/Twitch i z GitHubem, żeby sprawdzić aktualizacje (a przy wpisaniu klucza motywu – z serwerem motywów, który dostaje klucz i nazwę Twojego kanału).
+**Gdzie są moje dane?** Lista, ustawienia i historia zapisują się na Twoim komputerze. Nic nie jest wysyłane na zewnątrz – aplikacja łączy się tylko z czatem Kick/Twitch i z GitHubem, żeby sprawdzić aktualizacje (a przy wpisaniu klucza motywu – z serwerem motywów, który dostaje klucz i nazwę Twojego kanału). Po połączeniu bota aplikacja łączy się też z serwerem Stream Raffly (logowanie bota, status PRO), a przy zakupie PRO – z Polar.sh.
 
 📄 Pełna instrukcja w PDF jest w każdym [wydaniu](https://github.com/CzeryGamer/stream-raffly/releases/latest) (plik `Instrukcja.pdf`).
 
