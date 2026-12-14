@@ -22,7 +22,7 @@
 
 **Stream Raffly** ist eine kostenlose Windows-App für Gewinnspiele im Stream. Zuschauer schreiben ein Stichwort in den Chat (z. B. `!giveaway`) und du ziehst mit einem Klick und einer auffälligen Animation den Gewinner – in der App und im Stream über OBS.
 
-- 🔓 **Ohne Anmeldung** – die App liest den öffentlichen Chat wie ein normaler Zuschauer und schreibt nichts hinein. Kein Passwort nötig.
+- 🔓 **Verlosungen ohne Anmeldung** – die App liest den öffentlichen Chat wie ein normaler Zuschauer. Kein Passwort nötig. Der Chat-Bot ist optional.
 - 🟩 **Kick und Twitch** – Umschalter oben, jede Plattform hat eigene Teilnehmer.
 - 🎰 **Roulette oder Glücksrad** – mit Sounds, einstellbarer Dauer und Geschwindigkeit.
 - ♾️ **Keine Teilnehmergrenze** – im Roulette fährt jeder vorbei, auf dem Rad hat jeder sein Feld (bei Tausenden Teilnehmern werden die Felder einfach schmaler).
@@ -35,6 +35,8 @@
 - 🔄 **Automatische Updates** – eine neue Version von GitHub wird mit einem Klick installiert.
 - 🌍 **5 Sprachen:** Polski, English, Deutsch, Русский, Türkçe · Designs: Grün, Hell, Dunkel, Kick, Twitch.
 - ⭐ **Eigenes Streamer-Theme** – ein Theme nur für dich (deine Fotos, Logo, Farben, Gewinner-Schriftzug), freigeschaltet mit einem einmaligen Schlüssel.
+- 🤖 **Chat-Bot (Kick und Twitch)** – nach dem Verbinden deines Kanals kündigt er Teilnahme und Gewinner als **StreamRaffly** an, und im Tab **Widgets** findest du Chat-Befehle, Timer und Sounds für Kanalpunkte (auch in OBS).
+- 💎 **Stream Raffly PRO** – bis zu 50 Sounds für Kanalpunkte und eine Preisverlosung für Kanalpunkte. [Mehr ↓](#pro)
 - 🎲 **Fair:** der Gewinner wird vor der Animation mit einem sicheren Zufallsgenerator bestimmt.
 
 ## Download und Installation
@@ -101,6 +103,73 @@ Kartenfarben: 🟥 Kanalinhaber · 🟨 Abonnent · 🟩 Moderator · 🩷 VIP �
 
 <br clear="right">
 
+<a id="pro"></a>
+## Chat-Bot, Widgets und PRO (neu in 1.12)
+
+### 1. Bot verbinden
+
+<img src="docs/bot-en.png" width="260" align="right" alt="Chat-Bot">
+
+1. Öffne den Tab **App** (⚙️) → Abschnitt **Chat-Bot** (Kick oder Twitch – je nach oben gewählter Plattform).
+2. Klicke auf **Mit Kick verbinden** / **Mit Twitch verbinden** und melde dich auf der Kick-/Twitch-Seite an. Die App sieht dein Passwort nicht.
+3. Mach den Bot zum Moderator – schreib `/mod StreamRaffly` in deinen Chat. Sonst kann ein eingeschränkter Chat (z. B. nur Follower) seine Nachrichten blockieren. Ist der Bot Moderator, zeigt die App ein grünes ✓.
+4. Klicke auf **Test senden** – im Chat erscheint eine Nachricht von **StreamRaffly**.
+
+Der Bot kündigt Start und Ende der Teilnahme sowie die Gewinner an. Der Schalter **Bot schreibt im Chat** schaltet alle seine Nachrichten ab (z. B. wenn du einen anderen Bot nutzt).
+
+<br clear="right">
+
+### 2. Sounds für Kanalpunkte
+
+<div align="center"><img src="docs/dzwieki-en.png" width="860" alt="Sounds für Kanalpunkte"></div>
+
+1. **Widgets** (🧩) → **Sounds** → **+ Sounds hinzufügen** und MP3/WAV/OGG-Dateien wählen.
+2. Name der Belohnung und Preis in Punkten festlegen, dann **Belohnungen an Kick/Twitch senden** klicken. Die App erstellt die Belohnungen auf deinem Kanal.
+3. Ein Zuschauer löst eine Belohnung ein – der Sound spielt in der App oder in OBS. Damit Zuschauer ihn immer hören, füge in OBS eine **Browser**-Quelle mit der Adresse `…/dzwieki` hinzu und aktiviere **Audio über OBS steuern**.
+
+Kostenlos: 5 Sounds. PRO: bis zu 50.
+
+### 3. Befehle und Timer
+
+<div align="center"><img src="docs/komendy-en.png" width="860" alt="Chat-Befehle"></div>
+
+- **Befehle:** Ein Zuschauer schreibt z. B. `!discord` und der Bot antwortet mit deinem Text. `{user}` setzt den Namen des Zuschauers ein. Abklingzeit und „nur Moderatoren“ sind einstellbar.
+- **Timer:** Der Bot schreibt alle X Minuten eine Nachricht – aber nur, wenn im Chat mindestens Y Nachrichten kamen (kein Spam in einem leeren Chat).
+
+<div align="center"><img src="docs/timery-en.png" width="860" alt="Timer"></div>
+
+### 4. Preisverlosung für Kanalpunkte (PRO)
+
+<div align="center"><img src="docs/losowanie-za-punkty-en.png" width="860" alt="Preisverlosung für Kanalpunkte"></div>
+
+1. **Widgets** → **Punkte-Verlosung** → Titel der Belohnung, Preis und Drehzeit festlegen.
+2. Gegenstände hinzufügen: Bild (Quadrat anklicken), Name, Chance in % und Farbe. Die Chancen müssen zusammen 100 % ergeben.
+3. **▶ Verlosung testen** zeigt die Animation, danach **Belohnungen an Kick/Twitch senden**.
+4. Füge in OBS eine **Browser**-Quelle mit der Adresse `…/skrzynka` (1920 × 1080) hinzu. Löst ein Zuschauer die Belohnung ein, dreht sich auf dem Stream eine Leiste mit Preisen und der Bot gratuliert im Chat. Gewinne landen im **Gewinnverlauf**, wo du abhakst, was du schon ausgegeben hast.
+
+<div align="center"><img src="docs/obs-losowanie-en.png" width="860" alt="Verlosung in OBS"><br><img src="docs/obs-wynik-en.png" width="640" alt="Ergebnis in OBS"></div>
+
+### 5. Stream Raffly PRO
+
+<img src="docs/pro-en.png" width="320" align="right" alt="Stream Raffly PRO">
+
+| | Kostenlos | PRO |
+|---|---|---|
+| Verlosungen, OBS-Overlays, Stream Deck, Hotkeys | ✅ | ✅ |
+| Bot, Befehle, Timer | ✅ | ✅ |
+| Sounds für Kanalpunkte | 5 | bis zu 50 |
+| Preisverlosung für Kanalpunkte | – | ✅ |
+
+**PRO kostet 2,99 $ im Monat oder 24,99 $ im Jahr** (−30 %). Du kaufst es in der App mit **Alle PRO-Funktionen freischalten**. Die Zahlung läuft über Polar.sh.
+
+- PRO gehört zum verbundenen Kanal und funktioniert auf jedem Computer, sobald du diesen Kanal verbindest.
+- Es schaltet sich direkt nach der Zahlung von selbst ein.
+- Kündigen kannst du jederzeit im Polar-Kundenportal (Link in der Bestätigungs-E-Mail).
+
+> ℹ️ Auf Twitch gibt es Kanalpunkte-Belohnungen nur für Affiliate- oder Partner-Kanäle.
+
+<br clear="right">
+
 ## Eigenes Streamer-Theme (mit Schlüssel)
 
 <div align="center"><img src="docs/motyw-streamera.png" width="860" alt="Streamer-Theme"></div>
@@ -115,13 +184,13 @@ Du kannst ein Theme bekommen, das nur für dich gestaltet ist: deine Fotos im Hi
 
 ## Häufige Fragen
 
-**Muss ich ein Passwort eingeben?** Nein. Die App liest nur den öffentlichen Chat.
+**Muss ich ein Passwort eingeben?** Nein. Verlosungen nutzen den öffentlichen Chat. Den Bot verbindest du über die Anmeldung auf der Kick-/Twitch-Seite – die App sieht dein Passwort nicht.
 
 **Keine Verbindung zum Kanal.** Kanalnamen, gewählte Plattform und Internet prüfen.
 
 **Das Overlay erscheint nicht in OBS.** Stream Raffly muss laufen (darf im Infobereich versteckt sein). Adresse und Größe 1920 × 1080 prüfen.
 
-**Wo sind meine Daten?** Liste, Einstellungen und Verlauf werden auf deinem Computer gespeichert. Nichts wird weitergegeben – die App verbindet sich nur mit dem Kick-/Twitch-Chat und mit GitHub, um nach Updates zu suchen (und beim Eingeben eines Theme-Schlüssels mit dem Theme-Server, der den Schlüssel und deinen Kanalnamen erhält).
+**Wo sind meine Daten?** Liste, Einstellungen und Verlauf werden auf deinem Computer gespeichert. Nichts wird weitergegeben – die App verbindet sich nur mit dem Kick-/Twitch-Chat und mit GitHub, um nach Updates zu suchen (und beim Eingeben eines Theme-Schlüssels mit dem Theme-Server, der den Schlüssel und deinen Kanalnamen erhält). Mit verbundenem Bot spricht die App auch mit dem Stream-Raffly-Server (Bot-Anmeldung, PRO-Status), und beim Kauf von PRO mit Polar.sh.
 
 📄 Die vollständige PDF-Anleitung (Polnisch) liegt jedem [Release](https://github.com/CzeryGamer/stream-raffly/releases/latest) bei (`Instrukcja.pdf`).
 
