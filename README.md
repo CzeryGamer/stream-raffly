@@ -6,7 +6,7 @@
 
 **Losowania z czatu Kick i Twitch – z ruletką, kołem fortuny i nakładką OBS**
 
-**🇵🇱 Polski** · [🇬🇧 English](README.en.md) · [🇩🇪 Deutsch](README.de.md) · [🇷🇺 Русский](README.ru.md) · [🇹🇷 Türkçe](README.tr.md)
+**🇵🇱 Polski** · [🇬🇧 English](README.en.md) · [🇩🇪 Deutsch](README.de.md) · [🇷🇺 Русский](README.ru.md)
 
 <a href="https://apps.microsoft.com/detail/9P90PWKKS9RR"><img src="https://get.microsoft.com/images/pl%20dark.svg" width="220" alt="Pobierz z Microsoft Store"></a>
 
