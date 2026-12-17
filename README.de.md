@@ -6,7 +6,7 @@
 
 **Gewinnspiele aus dem Kick- und Twitch-Chat – mit Roulette, Glücksrad und OBS-Overlay**
 
-[🇵🇱 Polski](README.md) · [🇬🇧 English](README.en.md) · **🇩🇪 Deutsch** · [🇷🇺 Русский](README.ru.md) · [🇹🇷 Türkçe](README.tr.md)
+[🇵🇱 Polski](README.md) · [🇬🇧 English](README.en.md) · **🇩🇪 Deutsch** · [🇷🇺 Русский](README.ru.md)
 
 <a href="https://apps.microsoft.com/detail/9P90PWKKS9RR"><img src="https://get.microsoft.com/images/de%20dark.svg" width="220" alt="Im Microsoft Store herunterladen"></a>
 
