@@ -33,11 +33,13 @@
 - ⌨️ **Global hotkeys** that work even in-game.
 - 📜 **Winner history** with ✓ / ✗ and search.
 - 🔄 **Automatic updates** – a new version from GitHub installs with one click.
-- 🌍 **5 languages:** Polski, English, Deutsch, Русский, Türkçe · themes: Green, Light, Dark, Kick, Twitch.
+- 🌍 **4 languages:** Polski, English, Deutsch, Русский · themes: Green, Light, Dark, Kick, Twitch.
 - ⭐ **Your own streamer theme** – a theme made just for you (your photos, logo, colours, winner caption), unlocked with a one-time key.
 - 🤖 **Chat bot (Kick and Twitch)** – once you connect your channel it announces entries and winners as **StreamRaffly**, and the **Widgets** tab gives you chat commands, timers and channel point sounds (also in OBS).
-- 💎 **Stream Raffly PRO** – up to 50 channel point sounds and a prize draw for channel points. [More ↓](#pro)
+- 💎 **Stream Raffly PRO** – up to 50 channel point sounds, a prize draw and fortunes for channel points. [More ↓](#pro)
 - 🎲 **Fair:** the winner is chosen by a secure random generator before the animation starts.
+- 🥠 **Fortunes for channel points (PRO)** – a viewer redeems a reward and a fortune cookie flies in on stream, cracks open and a slip with a random fortune pops out, then burns away. [More ↓](#fortunes)
+- 🚀 **Constantly developed** – new features arrive regularly and updates install themselves.
 
 ## Download and install
 
@@ -149,7 +151,17 @@ Free: 5 sounds. PRO: up to 50.
 
 <div align="center"><img src="docs/obs-losowanie-en.png" width="860" alt="Prize draw in OBS"><br><img src="docs/obs-wynik-en.png" width="640" alt="Prize draw result in OBS"></div>
 
-### 5. Stream Raffly PRO
+<a id="fortunes"></a>
+### 5. Fortunes for channel points (PRO)
+
+<div align="center"><img src="docs/wrozby-obs.png" width="860" alt="Fortune for points in OBS"></div>
+
+1. In the left menu, in the **PRO** group, open **Fortunes for points** → set the reward title, the price and how many seconds the slip stays on screen.
+2. Write your fortunes (10 examples to start with). Each has the same chance, and the same one never comes up twice in a row.
+3. Click **🥠 Test in OBS**, then **Send rewards to Kick**.
+4. In OBS add a **Browser** source with the fortune address (1920 × 1080). When a viewer redeems the reward, the cookie flies in from the right, shakes, cracks and a slip with the fortune pops out. The viewer's name shows under the cookie, and at the end the slip burns away together with it. Sounds (whoosh, crack, fire) can be turned off.
+
+### 6. Stream Raffly PRO
 
 <img src="docs/pro-en.png" width="320" align="right" alt="Stream Raffly PRO">
 
@@ -159,6 +171,7 @@ Free: 5 sounds. PRO: up to 50.
 | Bot, commands, timers | ✅ | ✅ |
 | Channel point sounds | 5 | up to 50 |
 | Channel point prize draw | – | ✅ |
+| Fortunes for channel points | – | ✅ |
 
 **PRO costs $2.99 a month or $24.99 a year** (−30%). Buy it in the app with **Unlock all PRO features**. Payments are handled by Polar.sh.
 
