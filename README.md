@@ -33,11 +33,13 @@
 - ⌨️ **Skróty klawiszowe** działające także w grze.
 - 📜 **Historia zwycięzców** z ✓ / ✗ i wyszukiwarką.
 - 🔄 **Automatyczne aktualizacje** – nowa wersja z GitHuba instaluje się jednym kliknięciem.
-- 🌍 **5 języków:** polski, English, Deutsch, Русский, Türkçe · motywy: Zielony, Jasny, Ciemny, Kick, Twitch.
+- 🌍 **4 języki:** polski, English, Deutsch, Русский · motywy: Zielony, Jasny, Ciemny, Kick, Twitch.
 - ⭐ **Własny motyw streamera** – motyw zrobiony specjalnie dla Ciebie (Twoje zdjęcia, logo, kolory, napis dla zwycięzcy), aktywowany jednorazowym kluczem.
 - 🤖 **Bot na czacie (Kick i Twitch)** – po połączeniu kanału ogłasza zapisy i zwycięzców jako **StreamRaffly**, a w zakładce **Widgety** masz komendy czatu, timery i dźwięki za punkty kanału (także w OBS).
-- 💎 **Stream Raffly PRO** – do 50 dźwięków za punkty kanału i losowanie nagród za punkty kanału. [Więcej ↓](#pro)
+- 💎 **Stream Raffly PRO** – do 50 dźwięków za punkty kanału, losowanie nagród i wróżby za punkty kanału. [Więcej ↓](#pro)
 - 🎲 **Uczciwie:** zwycięzca jest wybierany bezpiecznym generatorem losowym jeszcze przed animacją.
+- 🥠 **Wróżby za punkty kanału (PRO)** – widz odbiera nagrodę, a na streamie wjeżdża ciasteczko, pęka i wylatuje karteczka z losową wróżbą, która na koniec się spala. [Więcej ↓](#wrozby)
+- 🚀 **Aplikacja jest cały czas rozwijana** – regularnie dochodzą nowe funkcje, a aktualizacje instalują się same.
 
 ## Pobieranie i instalacja
 
@@ -149,7 +151,17 @@ Za darmo masz 5 dźwięków, z PRO – do 50.
 
 <div align="center"><img src="docs/obs-losowanie.png" width="860" alt="Losowanie w OBS"><br><img src="docs/obs-wynik.png" width="640" alt="Wynik losowania w OBS"></div>
 
-### 5. Stream Raffly PRO
+<a id="wrozby"></a>
+### 5. Wróżby za punkty kanału (PRO)
+
+<div align="center"><img src="docs/wrozby-obs.png" width="860" alt="Wróżba za punkty w OBS"></div>
+
+1. W lewym menu, w grupie **PRO**, otwórz **Wróżby za punkty** → ustaw tytuł nagrody, cenę i ile sekund karteczka ma być na ekranie.
+2. Wpisz swoje wróżby (na start masz 10 przykładowych). Każda ma takie same szanse, a ta sama nie wypadnie dwa razy pod rząd.
+3. Kliknij **🥠 Testuj w OBS**, a potem **Wyślij nagrody na Kick**.
+4. W OBS dodaj źródło **Przeglądarka** z adresem wróżby (1920 × 1080). Gdy widz odbierze nagrodę, ciasteczko wjeżdża z prawej, drży, pęka i wylatuje karteczka z wróżbą. Pod ciasteczkiem widać nick widza, a na koniec karteczka spala się razem z nim. Dźwięki (świst, trzask, ogień) możesz wyłączyć.
+
+### 6. Stream Raffly PRO
 
 <img src="docs/pro.png" width="320" align="right" alt="Stream Raffly PRO">
 
@@ -159,6 +171,7 @@ Za darmo masz 5 dźwięków, z PRO – do 50.
 | Bot, komendy, timery | ✅ | ✅ |
 | Dźwięki za punkty kanału | 5 | do 50 |
 | Losowanie za punkty kanału | – | ✅ |
+| Wróżby za punkty kanału | – | ✅ |
 
 **PRO kosztuje 2,99 $ miesięcznie albo 24,99 $ rocznie** (−30%). Kupisz je w aplikacji przyciskiem **Odblokuj wszystkie funkcje PRO**. Płatność obsługuje Polar.sh.
 
