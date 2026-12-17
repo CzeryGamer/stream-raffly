@@ -33,11 +33,13 @@
 - ⌨️ **Globale Tastenkürzel**, die auch im Spiel funktionieren.
 - 📜 **Gewinnerverlauf** mit ✓ / ✗ und Suche.
 - 🔄 **Automatische Updates** – eine neue Version von GitHub wird mit einem Klick installiert.
-- 🌍 **5 Sprachen:** Polski, English, Deutsch, Русский, Türkçe · Designs: Grün, Hell, Dunkel, Kick, Twitch.
+- 🌍 **4 Sprachen:** Polski, English, Deutsch, Русский · Designs: Grün, Hell, Dunkel, Kick, Twitch.
 - ⭐ **Eigenes Streamer-Theme** – ein Theme nur für dich (deine Fotos, Logo, Farben, Gewinner-Schriftzug), freigeschaltet mit einem einmaligen Schlüssel.
 - 🤖 **Chat-Bot (Kick und Twitch)** – nach dem Verbinden deines Kanals kündigt er Teilnahme und Gewinner als **StreamRaffly** an, und im Tab **Widgets** findest du Chat-Befehle, Timer und Sounds für Kanalpunkte (auch in OBS).
-- 💎 **Stream Raffly PRO** – bis zu 50 Sounds für Kanalpunkte und eine Preisverlosung für Kanalpunkte. [Mehr ↓](#pro)
+- 💎 **Stream Raffly PRO** – bis zu 50 Sounds für Kanalpunkte, eine Preisverlosung und Glückskekse für Kanalpunkte. [Mehr ↓](#pro)
 - 🎲 **Fair:** der Gewinner wird vor der Animation mit einem sicheren Zufallsgenerator bestimmt.
+- 🥠 **Glückskekse für Kanalpunkte (PRO)** – ein Zuschauer löst eine Belohnung ein, im Stream fliegt ein Glückskeks herein, bricht auf und ein Zettel mit einer zufälligen Weissagung kommt heraus, der am Ende verbrennt. [Mehr ↓](#gluckskekse)
+- 🚀 **Wird ständig weiterentwickelt** – regelmäßig kommen neue Funktionen dazu, Updates installieren sich von selbst.
 
 ## Download und Installation
 
@@ -149,7 +151,17 @@ Kostenlos: 5 Sounds. PRO: bis zu 50.
 
 <div align="center"><img src="docs/obs-losowanie-en.png" width="860" alt="Verlosung in OBS"><br><img src="docs/obs-wynik-en.png" width="640" alt="Ergebnis in OBS"></div>
 
-### 5. Stream Raffly PRO
+<a id="gluckskekse"></a>
+### 5. Glückskekse für Kanalpunkte (PRO)
+
+<div align="center"><img src="docs/wrozby-obs.png" width="860" alt="Glückskeks für Punkte in OBS"></div>
+
+1. Öffne im linken Menü in der Gruppe **PRO** **Glückskekse für Punkte** → Titel der Belohnung, Preis und Anzeigedauer des Zettels einstellen.
+2. Schreibe deine Weissagungen (10 Beispiele zum Start). Jede hat die gleiche Chance, und dieselbe kommt nie zweimal hintereinander.
+3. Klicke **🥠 In OBS testen** und dann **Belohnungen an Kick senden**.
+4. Füge in OBS eine **Browser**-Quelle mit der Glückskeks-Adresse hinzu (1920 × 1080). Löst ein Zuschauer die Belohnung ein, fliegt der Keks von rechts herein, wackelt, bricht auf und ein Zettel mit der Weissagung kommt heraus. Unter dem Keks steht der Name des Zuschauers, am Ende verbrennt der Zettel zusammen mit ihm. Sounds (Wusch, Knacken, Feuer) lassen sich ausschalten.
+
+### 6. Stream Raffly PRO
 
 <img src="docs/pro-en.png" width="320" align="right" alt="Stream Raffly PRO">
 
@@ -159,6 +171,7 @@ Kostenlos: 5 Sounds. PRO: bis zu 50.
 | Bot, Befehle, Timer | ✅ | ✅ |
 | Sounds für Kanalpunkte | 5 | bis zu 50 |
 | Preisverlosung für Kanalpunkte | – | ✅ |
+| Glückskekse für Kanalpunkte | – | ✅ |
 
 **PRO kostet 2,99 $ im Monat oder 24,99 $ im Jahr** (−30 %). Du kaufst es in der App mit **Alle PRO-Funktionen freischalten**. Die Zahlung läuft über Polar.sh.
 
