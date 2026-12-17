@@ -6,7 +6,7 @@
 
 **Kick & Twitch chat giveaways – with a roulette, a prize wheel and an OBS overlay**
 
-[🇵🇱 Polski](README.md) · **🇬🇧 English** · [🇩🇪 Deutsch](README.de.md) · [🇷🇺 Русский](README.ru.md) · [🇹🇷 Türkçe](README.tr.md)
+[🇵🇱 Polski](README.md) · **🇬🇧 English** · [🇩🇪 Deutsch](README.de.md) · [🇷🇺 Русский](README.ru.md)
 
 <a href="https://apps.microsoft.com/detail/9P90PWKKS9RR"><img src="https://get.microsoft.com/images/en-us%20dark.svg" width="220" alt="Get it from Microsoft Store"></a>
 
