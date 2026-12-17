@@ -6,7 +6,7 @@
 
 **Розыгрыши из чата Kick и Twitch – с рулеткой, колесом фортуны и оверлеем для OBS**
 
-[🇵🇱 Polski](README.md) · [🇬🇧 English](README.en.md) · [🇩🇪 Deutsch](README.de.md) · **🇷🇺 Русский** · [🇹🇷 Türkçe](README.tr.md)
+[🇵🇱 Polski](README.md) · [🇬🇧 English](README.en.md) · [🇩🇪 Deutsch](README.de.md) · **🇷🇺 Русский**
 
 <a href="https://apps.microsoft.com/detail/9P90PWKKS9RR"><img src="https://get.microsoft.com/images/ru%20dark.svg" width="220" alt="Скачать из Microsoft Store"></a>
 
