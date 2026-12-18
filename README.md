@@ -167,7 +167,8 @@ Za darmo masz 5 dźwięków, z PRO – do 50.
 
 | | Za darmo | PRO |
 |---|---|---|
-| Losowania, nakładki OBS, Stream Deck, skróty | ✅ | ✅ |
+| Losowania, nakładki OBS, skróty | ✅ | ✅ |
+| Stream Deck | 🔜 wkrótce | 🔜 wkrótce |
 | Bot, komendy, timery | ✅ | ✅ |
 | Dźwięki za punkty kanału | 5 | do 50 |
 | Losowanie za punkty kanału | – | ✅ |

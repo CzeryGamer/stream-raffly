@@ -167,7 +167,8 @@ Kostenlos: 5 Sounds. PRO: bis zu 50.
 
 | | Kostenlos | PRO |
 |---|---|---|
-| Verlosungen, OBS-Overlays, Stream Deck, Hotkeys | ✅ | ✅ |
+| Verlosungen, OBS-Overlays, Hotkeys | ✅ | ✅ |
+| Stream Deck | 🔜 bald verfügbar | 🔜 bald verfügbar |
 | Bot, Befehle, Timer | ✅ | ✅ |
 | Sounds für Kanalpunkte | 5 | bis zu 50 |
 | Preisverlosung für Kanalpunkte | – | ✅ |

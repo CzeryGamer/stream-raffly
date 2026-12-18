@@ -167,7 +167,8 @@ Free: 5 sounds. PRO: up to 50.
 
 | | Free | PRO |
 |---|---|---|
-| Giveaways, OBS overlays, Stream Deck, hotkeys | ✅ | ✅ |
+| Giveaways, OBS overlays, hotkeys | ✅ | ✅ |
+| Stream Deck | 🔜 coming soon | 🔜 coming soon |
 | Bot, commands, timers | ✅ | ✅ |
 | Channel point sounds | 5 | up to 50 |
 | Channel point prize draw | – | ✅ |
