@@ -39,6 +39,7 @@
 - 💎 **Stream Raffly PRO** – bis zu 50 Sounds für Kanalpunkte, eine Preisverlosung und Glückskekse für Kanalpunkte. [Mehr ↓](#pro)
 - 🎲 **Fair:** der Gewinner wird vor der Animation mit einem sicheren Zufallsgenerator bestimmt.
 - 🥠 **Glückskekse für Kanalpunkte (PRO)** – ein Zuschauer löst eine Belohnung ein, im Stream fliegt ein Glückskeks herein, bricht auf und ein Zettel mit einer zufälligen Weissagung kommt heraus, der am Ende verbrennt. [Mehr ↓](#gluckskekse)
+- 🎵 **Song Request (kostenlos)** – Zuschauer wünschen sich mit `!sr` YouTube-Songs, und in OBS fährt ein „Läuft gerade“-Fenster mit drehender Schallplatte oder Equalizer ein. [Mehr ↓](#song-request)
 - 🚀 **Wird ständig weiterentwickelt** – regelmäßig kommen neue Funktionen dazu, Updates installieren sich von selbst.
 
 ## Download und Installation
@@ -161,7 +162,26 @@ Kostenlos: 5 Sounds. PRO: bis zu 50.
 3. Klicke **🥠 In OBS testen** und dann **Belohnungen an Kick senden**.
 4. Füge in OBS eine **Browser**-Quelle mit der Glückskeks-Adresse hinzu (1920 × 1080). Löst ein Zuschauer die Belohnung ein, fliegt der Keks von rechts herein, wackelt, bricht auf und ein Zettel mit der Weissagung kommt heraus. Unter dem Keks steht der Name des Zuschauers, am Ende verbrennt der Zettel zusammen mit ihm. Sounds (Wusch, Knacken, Feuer) lassen sich ausschalten.
 
-### 6. Stream Raffly PRO
+<a id="song-request"></a>
+### 6. Song Request – Songs von Zuschauern (kostenlos)
+
+<div align="center"><img src="docs/song-request-en.png" width="860" alt="Song Request"></div>
+
+1. Verbinde den Chat (Kanalname oben → **Verbinden**). Der Bot ist optional – mit ihm bekommen Zuschauer Antworten im Chat.
+2. Kopiere im Tab **Song Request** die Adresse, füge in OBS eine **Browser**-Quelle mit **800 × 240** hinzu und schiebe sie, wohin du willst.
+3. Schalte die Songwünsche ein (Schritt 3 im Tab). Bis dahin macht der Befehl `!sr` nichts.
+
+Ein Zuschauer schreibt `!sr YouTube-Link` und der Song kommt in die Warteschlange. Das Video läuft in der Ecke der App, die Lautstärke stellst du in Prozent ein.
+
+- **Regeln:** wer wünschen darf, maximale Länge, Songs pro Person und Mindestanzahl an Aufrufen. Livestreams werden nicht angenommen.
+- **Overlay:** drehende Schallplatte oder Equalizer, klein oder groß, Hintergrund von 0 bis 100 %.
+- `!song` zeigt, was läuft, und Moderatoren springen mit `!skip` zum nächsten Song.
+
+<div align="center"><img src="docs/song-disc-en.webp" width="49%" alt="Overlay in OBS"> <img src="docs/song-eq-en.webp" width="49%" alt="Overlay in OBS – equalizer"></div>
+
+> ⚠️ Bekannte Musik im Stream kann eine Urheberrechtsmeldung (DMCA) bekommen. Entscheidung und Verantwortung liegen beim Streamer.
+
+### 7. Stream Raffly PRO
 
 <img src="docs/pro-en.png" width="320" align="right" alt="Stream Raffly PRO">
 
@@ -170,6 +190,7 @@ Kostenlos: 5 Sounds. PRO: bis zu 50.
 | Verlosungen, OBS-Overlays, Hotkeys | ✅ | ✅ |
 | Stream Deck | 🔜 bald verfügbar | 🔜 bald verfügbar |
 | Bot, Befehle, Timer | ✅ | ✅ |
+| Song Request von YouTube | ✅ | ✅ |
 | Sounds für Kanalpunkte | 5 | bis zu 50 |
 | Preisverlosung für Kanalpunkte | – | ✅ |
 | Glückskekse für Kanalpunkte | – | ✅ |
@@ -204,7 +225,7 @@ Du kannst ein Theme bekommen, das nur für dich gestaltet ist: deine Fotos im Hi
 
 **Das Overlay erscheint nicht in OBS.** Stream Raffly muss laufen (darf im Infobereich versteckt sein). Adresse und Größe 1920 × 1080 prüfen.
 
-**Wo sind meine Daten?** Liste, Einstellungen und Verlauf werden auf deinem Computer gespeichert. Nichts wird weitergegeben – die App verbindet sich nur mit dem Kick-/Twitch-Chat und mit GitHub, um nach Updates zu suchen (und beim Eingeben eines Theme-Schlüssels mit dem Theme-Server, der den Schlüssel und deinen Kanalnamen erhält). Mit verbundenem Bot spricht die App auch mit dem Stream-Raffly-Server (Bot-Anmeldung, PRO-Status), und beim Kauf von PRO mit Polar.sh.
+**Wo sind meine Daten?** Liste, Einstellungen und Verlauf werden auf deinem Computer gespeichert. Nichts wird weitergegeben – die App verbindet sich nur mit dem Kick-/Twitch-Chat und mit GitHub, um nach Updates zu suchen (und beim Eingeben eines Theme-Schlüssels mit dem Theme-Server, der den Schlüssel und deinen Kanalnamen erhält). Mit verbundenem Bot spricht die App auch mit dem Stream-Raffly-Server (Bot-Anmeldung, PRO-Status), und beim Kauf von PRO mit Polar.sh. Song Request nutzt YouTube: Videos laufen im offiziellen YouTube-Player, und die ID eines gewünschten Videos geht an den Stream-Raffly-Server, der Aufrufe und Länge bei YouTube prüft (ohne Zuschauernamen). Mit der Nutzung akzeptierst du die [YouTube-Nutzungsbedingungen](https://www.youtube.com/t/terms) und die [Google-Datenschutzerklärung](https://policies.google.com/privacy).
 
 📄 Die vollständige PDF-Anleitung (Polnisch) liegt jedem [Release](https://github.com/CzeryGamer/stream-raffly/releases/latest) bei (`Instrukcja.pdf`).
 

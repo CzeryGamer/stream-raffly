@@ -39,6 +39,7 @@
 - 💎 **Stream Raffly PRO** – up to 50 channel point sounds, a prize draw and fortunes for channel points. [More ↓](#pro)
 - 🎲 **Fair:** the winner is chosen by a secure random generator before the animation starts.
 - 🥠 **Fortunes for channel points (PRO)** – a viewer redeems a reward and a fortune cookie flies in on stream, cracks open and a slip with a random fortune pops out, then burns away. [More ↓](#fortunes)
+- 🎵 **Song request (free)** – viewers request YouTube songs with `!sr`, and a “Now playing” box with a spinning record or an equalizer slides in on OBS. [More ↓](#song-request)
 - 🚀 **Constantly developed** – new features arrive regularly and updates install themselves.
 
 ## Download and install
@@ -161,7 +162,26 @@ Free: 5 sounds. PRO: up to 50.
 3. Click **🥠 Test in OBS**, then **Send rewards to Kick**.
 4. In OBS add a **Browser** source with the fortune address (1920 × 1080). When a viewer redeems the reward, the cookie flies in from the right, shakes, cracks and a slip with the fortune pops out. The viewer's name shows under the cookie, and at the end the slip burns away together with it. Sounds (whoosh, crack, fire) can be turned off.
 
-### 6. Stream Raffly PRO
+<a id="song-request"></a>
+### 6. Song request – songs from your viewers (free)
+
+<div align="center"><img src="docs/song-request-en.png" width="860" alt="Song request"></div>
+
+1. Connect the chat (channel name at the top → **Connect**). The bot is optional – with it, viewers get replies in chat.
+2. In the **Song request** tab click **Copy address**, then in OBS add a **Browser** source sized **800 × 240** and move it wherever you like.
+3. Turn on song requests (step 3 in the tab). Until you do, the `!sr` command does nothing.
+
+A viewer types `!sr YouTube link` and the song joins the queue. The video plays in the corner of the app and you set the volume in percent.
+
+- **Rules:** who can request, longest song, songs per person and a minimum number of views. Live streams are not accepted.
+- **Overlay:** spinning record or equalizer, small or large, background from 0 to 100%.
+- `!song` shows what is playing, and moderators use `!skip` to go to the next song.
+
+<div align="center"><img src="docs/song-disc-en.webp" width="49%" alt="Now playing overlay in OBS"> <img src="docs/song-eq-en.webp" width="49%" alt="Now playing overlay in OBS – equalizer"></div>
+
+> ⚠️ Well-known music on stream may get a copyright claim (DMCA). The decision and responsibility are the streamer's.
+
+### 7. Stream Raffly PRO
 
 <img src="docs/pro-en.png" width="320" align="right" alt="Stream Raffly PRO">
 
@@ -170,6 +190,7 @@ Free: 5 sounds. PRO: up to 50.
 | Giveaways, OBS overlays, hotkeys | ✅ | ✅ |
 | Stream Deck | 🔜 coming soon | 🔜 coming soon |
 | Bot, commands, timers | ✅ | ✅ |
+| YouTube song request | ✅ | ✅ |
 | Channel point sounds | 5 | up to 50 |
 | Channel point prize draw | – | ✅ |
 | Fortunes for channel points | – | ✅ |
@@ -204,7 +225,7 @@ You can get a theme designed just for you: your photos in the background, your l
 
 **The overlay doesn't show up in OBS.** Stream Raffly has to be running (it can be hidden in the tray). Check the address and the 1920 × 1080 size.
 
-**Where is my data?** The list, settings and history are saved on your computer. Nothing is sent anywhere – the app only connects to the Kick/Twitch chat and to GitHub to check for updates (and, when you enter a theme key, to the theme server, which receives the key and your channel name). With the bot connected, the app also talks to the Stream Raffly server (bot sign-in, PRO status), and when you buy PRO – to Polar.sh.
+**Where is my data?** The list, settings and history are saved on your computer. Nothing is sent anywhere – the app only connects to the Kick/Twitch chat and to GitHub to check for updates (and, when you enter a theme key, to the theme server, which receives the key and your channel name). With the bot connected, the app also talks to the Stream Raffly server (bot sign-in, PRO status), and when you buy PRO – to Polar.sh. Song request uses YouTube: videos play in the official YouTube player, and the ID of a requested video is sent to the Stream Raffly server, which checks its view count and length on YouTube (no viewer names). By using this feature you accept the [YouTube Terms](https://www.youtube.com/t/terms) and the [Google Privacy Policy](https://policies.google.com/privacy).
 
 📄 The full PDF manual (Polish) is in every [release](https://github.com/CzeryGamer/stream-raffly/releases/latest) (`Instrukcja.pdf`).
 

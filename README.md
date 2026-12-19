@@ -39,6 +39,7 @@
 - 💎 **Stream Raffly PRO** – do 50 dźwięków za punkty kanału, losowanie nagród i wróżby za punkty kanału. [Więcej ↓](#pro)
 - 🎲 **Uczciwie:** zwycięzca jest wybierany bezpiecznym generatorem losowym jeszcze przed animacją.
 - 🥠 **Wróżby za punkty kanału (PRO)** – widz odbiera nagrodę, a na streamie wjeżdża ciasteczko, pęka i wylatuje karteczka z losową wróżbą, która na koniec się spala. [Więcej ↓](#wrozby)
+- 🎵 **Song request (za darmo)** – widzowie zamawiają piosenki z YouTube komendą `!sr`, a w OBS wysuwa się okienko „Teraz gra” z kręcącą się płytą albo equalizerem. [Więcej ↓](#song-request)
 - 🚀 **Aplikacja jest cały czas rozwijana** – regularnie dochodzą nowe funkcje, a aktualizacje instalują się same.
 
 ## Pobieranie i instalacja
@@ -161,7 +162,26 @@ Za darmo masz 5 dźwięków, z PRO – do 50.
 3. Kliknij **🥠 Testuj w OBS**, a potem **Wyślij nagrody na Kick**.
 4. W OBS dodaj źródło **Przeglądarka** z adresem wróżby (1920 × 1080). Gdy widz odbierze nagrodę, ciasteczko wjeżdża z prawej, drży, pęka i wylatuje karteczka z wróżbą. Pod ciasteczkiem widać nick widza, a na koniec karteczka spala się razem z nim. Dźwięki (świst, trzask, ogień) możesz wyłączyć.
 
-### 6. Stream Raffly PRO
+<a id="song-request"></a>
+### 6. Song request – piosenki od widzów (za darmo)
+
+<div align="center"><img src="docs/song-request.png" width="860" alt="Song request"></div>
+
+1. Połącz czat (nazwa kanału u góry → **Połącz**). Bot jest opcjonalny – z nim widzowie dostają odpowiedzi na czacie.
+2. W zakładce **Song request** kliknij **Kopiuj adres**, a w OBS dodaj źródło **Przeglądarka** o rozmiarze **800 × 240** i przesuń je, gdzie chcesz.
+3. Włącz **Przyjmuj piosenki z czatu**. Dopóki tego nie zrobisz, komenda `!sr` nic nie robi.
+
+Widz pisze `!sr link z YouTube` i piosenka trafia do kolejki. Film gra w rogu aplikacji, a Ty ustawiasz głośność w procentach.
+
+- **Zasady:** kto może zamawiać, najdłuższa piosenka, ile piosenek na osobę i minimum wyświetleń filmu. Transmisje na żywo nie przechodzą.
+- **Nakładka:** kręcąca się płyta albo equalizer, mała lub duża, tło od 0 do 100%.
+- `!song` pokazuje, co gra, a moderator komendą `!skip` przechodzi do następnej piosenki.
+
+<div align="center"><img src="docs/song-disc.webp" width="49%" alt="Nakładka Teraz gra w OBS"> <img src="docs/song-eq.webp" width="49%" alt="Nakładka Teraz gra w OBS – equalizer"></div>
+
+> ⚠️ Znana muzyka na streamie może dostać zgłoszenie praw autorskich (DMCA). Decyzja i odpowiedzialność są po stronie streamera.
+
+### 7. Stream Raffly PRO
 
 <img src="docs/pro.png" width="320" align="right" alt="Stream Raffly PRO">
 
@@ -170,6 +190,7 @@ Za darmo masz 5 dźwięków, z PRO – do 50.
 | Losowania, nakładki OBS, skróty | ✅ | ✅ |
 | Stream Deck | 🔜 wkrótce | 🔜 wkrótce |
 | Bot, komendy, timery | ✅ | ✅ |
+| Song request z YouTube | ✅ | ✅ |
 | Dźwięki za punkty kanału | 5 | do 50 |
 | Losowanie za punkty kanału | – | ✅ |
 | Wróżby za punkty kanału | – | ✅ |
@@ -204,7 +225,7 @@ Możesz mieć motyw zaprojektowany specjalnie dla Ciebie: Twoje zdjęcia w tle, 
 
 **Nakładka nie pojawia się w OBS.** Stream Raffly musi być włączony (może być schowany przy zegarze). Sprawdź adres i rozmiar 1920 × 1080.
 
-**Gdzie są moje dane?** Lista, ustawienia i historia zapisują się na Twoim komputerze. Nic nie jest wysyłane na zewnątrz – aplikacja łączy się tylko z czatem Kick/Twitch i z GitHubem, żeby sprawdzić aktualizacje (a przy wpisaniu klucza motywu – z serwerem motywów, który dostaje klucz i nazwę Twojego kanału). Po połączeniu bota aplikacja łączy się też z serwerem Stream Raffly (logowanie bota, status PRO), a przy zakupie PRO – z Polar.sh.
+**Gdzie są moje dane?** Lista, ustawienia i historia zapisują się na Twoim komputerze. Nic nie jest wysyłane na zewnątrz – aplikacja łączy się tylko z czatem Kick/Twitch i z GitHubem, żeby sprawdzić aktualizacje (a przy wpisaniu klucza motywu – z serwerem motywów, który dostaje klucz i nazwę Twojego kanału). Po połączeniu bota aplikacja łączy się też z serwerem Stream Raffly (logowanie bota, status PRO), a przy zakupie PRO – z Polar.sh. Song request korzysta z YouTube: filmy gra oficjalny odtwarzacz YouTube, a numer zamówionego filmu trafia na serwer Stream Raffly, który sprawdza w YouTube liczbę wyświetleń i długość (bez nicków widzów). Używając tej funkcji, akceptujesz [warunki YouTube](https://www.youtube.com/t/terms) i [politykę prywatności Google](https://policies.google.com/privacy).
 
 📄 Pełna instrukcja w PDF jest w każdym [wydaniu](https://github.com/CzeryGamer/stream-raffly/releases/latest) (plik `Instrukcja.pdf`).
 
