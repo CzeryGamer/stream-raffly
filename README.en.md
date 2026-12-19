@@ -36,10 +36,12 @@
 - 🌍 **4 languages:** Polski, English, Deutsch, Русский · themes: Green, Light, Dark, Kick, Twitch.
 - ⭐ **Your own streamer theme** – a theme made just for you (your photos, logo, colours, winner caption), unlocked with a one-time key.
 - 🤖 **Chat bot (Kick and Twitch)** – once you connect your channel it announces entries and winners as **StreamRaffly**, and the **Widgets** tab gives you chat commands, timers and channel point sounds (also in OBS).
-- 💎 **Stream Raffly PRO** – up to 50 channel point sounds, a prize draw and fortunes for channel points. [More ↓](#pro)
+- 💎 **Stream Raffly PRO** – up to 50 channel point sounds, a prize draw and fortunes for channel points, and the viewer race. [More ↓](#pro)
 - 🎲 **Fair:** the winner is chosen by a secure random generator before the animation starts.
 - 🥠 **Fortunes for channel points (PRO)** – a viewer redeems a reward and a fortune cookie flies in on stream, cracks open and a slip with a random fortune pops out, then burns away. [More ↓](#fortunes)
-- 🎵 **Song request (free)** – viewers request YouTube songs with `!sr`, and a “Now playing” box with a spinning record or an equalizer slides in on OBS. [More ↓](#song-request)
+- 🏎️ **Viewer race (PRO)** – viewers join with `!start` and get a car with their name on it, and chat cheers for the drivers to make them go faster. [More ↓](#race)
+- 🎵 **Song request (free)** – viewers request YouTube songs with `!sr`, and a “Now playing” box with a spinning record (equalizer in PRO) slides in on OBS. [More ↓](#song-request)
+- 💚 **Support us** – a banner with a 3D gift you can use to show the app to your viewers. Off by default.
 - 🚀 **Constantly developed** – new features arrive regularly and updates install themselves.
 
 ## Download and install
@@ -158,7 +160,7 @@ Free: 5 sounds. PRO: up to 50.
 <div align="center"><img src="docs/wrozby-obs.png" width="860" alt="Fortune for points in OBS"></div>
 
 1. In the left menu, in the **PRO** group, open **Fortunes for points** → set the reward title, the price and how many seconds the slip stays on screen.
-2. Write your fortunes (10 examples to start with). Each has the same chance, and the same one never comes up twice in a row.
+2. Write your fortunes (50 ready to use, up to 50 in total). Each has the same chance, and the same one never comes up twice in a row.
 3. Click **🥠 Test in OBS**, then **Send rewards to Kick**.
 4. In OBS add a **Browser** source with the fortune address (1920 × 1080). When a viewer redeems the reward, the cookie flies in from the right, shakes, cracks and a slip with the fortune pops out. The viewer's name shows under the cookie, and at the end the slip burns away together with it. Sounds (whoosh, crack, fire) can be turned off.
 
@@ -174,14 +176,27 @@ Free: 5 sounds. PRO: up to 50.
 A viewer types `!sr YouTube link` and the song joins the queue. The video plays in the corner of the app and you set the volume in percent.
 
 - **Rules:** who can request, longest song, songs per person and a minimum number of views. Live streams are not accepted.
-- **Overlay:** spinning record or equalizer, small or large, background from 0 to 100%.
+- **Overlay:** spinning record or equalizer (PRO), small or large, background from 0 to 100%.
 - `!song` shows what is playing, and moderators use `!skip` to go to the next song.
 
 <div align="center"><img src="docs/song-disc-en.webp" width="49%" alt="Now playing overlay in OBS"> <img src="docs/song-eq-en.webp" width="49%" alt="Now playing overlay in OBS – equalizer"></div>
 
 > ⚠️ Well-known music on stream may get a copyright claim (DMCA). The decision and responsibility are the streamer's.
 
-### 7. Stream Raffly PRO
+<a id="race"></a>
+### 7. Viewer race (PRO)
+
+<div align="center"><img src="docs/wyscig-en.webp" width="860" alt="Viewer race in OBS"></div>
+
+1. In the **PRO** group open **Viewer race** and type what they race for. Set the time to join, the number of spots (2–50) and the race length.
+2. In OBS add a **Browser** source (1280 × 520) with the address from the tab. Without OBS you see the race in the app, also in full screen.
+3. Click **🏁 Open sign-ups**. Viewers type `!start`, and when all spots are taken the race starts by itself.
+
+- **Cheering:** `!gas name` gives the car a boost for a few seconds. The more people cheer, the stronger it is. One person's cheer counts once every 3 seconds, so spam does nothing.
+- **Fair play:** the order of joining and the type of car make no difference. A boost raises the chances but does not guarantee a win.
+- Without PRO the tab plays a demo of the race.
+
+### 8. Stream Raffly PRO
 
 <img src="docs/pro-en.png" width="320" align="right" alt="Stream Raffly PRO">
 
@@ -194,6 +209,8 @@ A viewer types `!sr YouTube link` and the song joins the queue. The video plays 
 | Channel point sounds | 5 | up to 50 |
 | Channel point prize draw | – | ✅ |
 | Fortunes for channel points | – | ✅ |
+| Viewer race | – | ✅ |
+| Equalizer in the song request overlay | – | ✅ |
 
 **PRO costs $2.99 a month or $24.99 a year** (−30%). Buy it in the app with **Unlock all PRO features**. Payments are handled by Polar.sh.
 

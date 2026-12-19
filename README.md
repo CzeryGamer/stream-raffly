@@ -36,10 +36,12 @@
 - 🌍 **4 języki:** polski, English, Deutsch, Русский · motywy: Zielony, Jasny, Ciemny, Kick, Twitch.
 - ⭐ **Własny motyw streamera** – motyw zrobiony specjalnie dla Ciebie (Twoje zdjęcia, logo, kolory, napis dla zwycięzcy), aktywowany jednorazowym kluczem.
 - 🤖 **Bot na czacie (Kick i Twitch)** – po połączeniu kanału ogłasza zapisy i zwycięzców jako **StreamRaffly**, a w zakładce **Widgety** masz komendy czatu, timery i dźwięki za punkty kanału (także w OBS).
-- 💎 **Stream Raffly PRO** – do 50 dźwięków za punkty kanału, losowanie nagród i wróżby za punkty kanału. [Więcej ↓](#pro)
+- 💎 **Stream Raffly PRO** – do 50 dźwięków za punkty kanału, losowanie nagród i wróżby za punkty kanału oraz wyścig widzów. [Więcej ↓](#pro)
 - 🎲 **Uczciwie:** zwycięzca jest wybierany bezpiecznym generatorem losowym jeszcze przed animacją.
 - 🥠 **Wróżby za punkty kanału (PRO)** – widz odbiera nagrodę, a na streamie wjeżdża ciasteczko, pęka i wylatuje karteczka z losową wróżbą, która na koniec się spala. [Więcej ↓](#wrozby)
-- 🎵 **Song request (za darmo)** – widzowie zamawiają piosenki z YouTube komendą `!sr`, a w OBS wysuwa się okienko „Teraz gra” z kręcącą się płytą albo equalizerem. [Więcej ↓](#song-request)
+- 🏎️ **Wyścig widzów (PRO)** – widzowie dołączają komendą `!start` i dostają auto ze swoim nickiem, a czat dopinguje kierowców, żeby jechali szybciej. [Więcej ↓](#wyscig)
+- 🎵 **Song request (za darmo)** – widzowie zamawiają piosenki z YouTube komendą `!sr`, a w OBS wysuwa się okienko „Teraz gra” z kręcącą się płytą (equalizer w PRO). [Więcej ↓](#song-request)
+- 💚 **Wesprzyj** – baner z prezentem 3D, którym możesz pokazać aplikację widzom. Domyślnie wyłączony.
 - 🚀 **Aplikacja jest cały czas rozwijana** – regularnie dochodzą nowe funkcje, a aktualizacje instalują się same.
 
 ## Pobieranie i instalacja
@@ -158,7 +160,7 @@ Za darmo masz 5 dźwięków, z PRO – do 50.
 <div align="center"><img src="docs/wrozby-obs.png" width="860" alt="Wróżba za punkty w OBS"></div>
 
 1. W lewym menu, w grupie **PRO**, otwórz **Wróżby za punkty** → ustaw tytuł nagrody, cenę i ile sekund karteczka ma być na ekranie.
-2. Wpisz swoje wróżby (na start masz 10 przykładowych). Każda ma takie same szanse, a ta sama nie wypadnie dwa razy pod rząd.
+2. Wpisz swoje wróżby (na start masz 50 gotowych, limit to 50). Każda ma takie same szanse, a ta sama nie wypadnie dwa razy pod rząd.
 3. Kliknij **🥠 Testuj w OBS**, a potem **Wyślij nagrody na Kick**.
 4. W OBS dodaj źródło **Przeglądarka** z adresem wróżby (1920 × 1080). Gdy widz odbierze nagrodę, ciasteczko wjeżdża z prawej, drży, pęka i wylatuje karteczka z wróżbą. Pod ciasteczkiem widać nick widza, a na koniec karteczka spala się razem z nim. Dźwięki (świst, trzask, ogień) możesz wyłączyć.
 
@@ -174,14 +176,27 @@ Za darmo masz 5 dźwięków, z PRO – do 50.
 Widz pisze `!sr link z YouTube` i piosenka trafia do kolejki. Film gra w rogu aplikacji, a Ty ustawiasz głośność w procentach.
 
 - **Zasady:** kto może zamawiać, najdłuższa piosenka, ile piosenek na osobę i minimum wyświetleń filmu. Transmisje na żywo nie przechodzą.
-- **Nakładka:** kręcąca się płyta albo equalizer, mała lub duża, tło od 0 do 100%.
+- **Nakładka:** kręcąca się płyta albo equalizer (PRO), mała lub duża, tło od 0 do 100%.
 - `!song` pokazuje, co gra, a moderator komendą `!skip` przechodzi do następnej piosenki.
 
 <div align="center"><img src="docs/song-disc.webp" width="49%" alt="Nakładka Teraz gra w OBS"> <img src="docs/song-eq.webp" width="49%" alt="Nakładka Teraz gra w OBS – equalizer"></div>
 
 > ⚠️ Znana muzyka na streamie może dostać zgłoszenie praw autorskich (DMCA). Decyzja i odpowiedzialność są po stronie streamera.
 
-### 7. Stream Raffly PRO
+<a id="wyscig"></a>
+### 7. Wyścig widzów (PRO)
+
+<div align="center"><img src="docs/wyscig.webp" width="860" alt="Wyścig widzów w OBS"></div>
+
+1. W grupie **PRO** otwórz **Wyścig widzów** i wpisz, o co jadą. Ustaw czas na dołączenie, liczbę miejsc (2–50) i długość wyścigu.
+2. Dodaj w OBS źródło **Przeglądarka** (1280 × 520) z adresem z zakładki. Bez OBS wyścig zobaczysz w aplikacji, także na pełnym ekranie.
+3. Kliknij **🏁 Otwórz zapisy**. Widzowie piszą `!start`, a gdy miejsca się skończą, wyścig rusza sam.
+
+- **Doping:** `!gaz nick` daje autu boosta na kilka sekund. Im więcej osób dopinguje, tym mocniejszy. Doping jednej osoby liczy się raz na 3 sekundy, więc spam nic nie daje.
+- **Uczciwie:** kolejność zapisu i rodzaj auta nie mają znaczenia. Boost zwiększa szanse, ale nie gwarantuje wygranej.
+- Bez PRO w zakładce leci pokaz wyścigu.
+
+### 8. Stream Raffly PRO
 
 <img src="docs/pro.png" width="320" align="right" alt="Stream Raffly PRO">
 
@@ -194,6 +209,8 @@ Widz pisze `!sr link z YouTube` i piosenka trafia do kolejki. Film gra w rogu ap
 | Dźwięki za punkty kanału | 5 | do 50 |
 | Losowanie za punkty kanału | – | ✅ |
 | Wróżby za punkty kanału | – | ✅ |
+| Wyścig widzów | – | ✅ |
+| Equalizer w nakładce song request | – | ✅ |
 
 **PRO kosztuje 2,99 $ miesięcznie albo 24,99 $ rocznie** (−30%). Kupisz je w aplikacji przyciskiem **Odblokuj wszystkie funkcje PRO**. Płatność obsługuje Polar.sh.
 
