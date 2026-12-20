@@ -248,7 +248,7 @@
 
 ## Нравится Stream Raffly?
 
-⭐ **Поставь звезду** здесь, на GitHub (кнопка *Star* вверху), и [оцени приложение в Microsoft Store](https://apps.microsoft.com/detail/9P90PWKKS9RR) – так его найдут другие стримеры. Идеи, вопросы и отзывы пиши в [обсуждениях](https://github.com/CzeryGamer/stream-raffly/discussions).
+⭐ **Поставь звезду** здесь, на GitHub (кнопка *Star* вверху) – так его найдут другие стримеры. Идеи, вопросы и отзывы пиши в [обсуждениях](https://github.com/CzeryGamer/stream-raffly/discussions).
 
 ---
 

@@ -248,7 +248,7 @@ Możesz mieć motyw zaprojektowany specjalnie dla Ciebie: Twoje zdjęcia w tle, 
 
 ## Podoba Ci się Stream Raffly?
 
-⭐ **Zostaw gwiazdkę** tu na GitHubie (przycisk *Star* u góry) i [oceń aplikację w Microsoft Store](https://apps.microsoft.com/detail/9P90PWKKS9RR) – to pomaga innym streamerom ją znaleźć. Pomysły, pytania i opinie wpisuj w [dyskusjach](https://github.com/CzeryGamer/stream-raffly/discussions).
+⭐ **Zostaw gwiazdkę** tu na GitHubie (przycisk *Star* u góry) – to pomaga innym streamerom ją znaleźć. Pomysły, pytania i opinie wpisuj w [dyskusjach](https://github.com/CzeryGamer/stream-raffly/discussions).
 
 ---
 

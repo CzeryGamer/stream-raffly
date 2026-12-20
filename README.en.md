@@ -248,7 +248,7 @@ You can get a theme designed just for you: your photos in the background, your l
 
 ## Enjoying Stream Raffly?
 
-⭐ **Leave a star** here on GitHub (the *Star* button at the top) and [rate the app in the Microsoft Store](https://apps.microsoft.com/detail/9P90PWKKS9RR) – it helps other streamers find it. Share ideas, questions and feedback in [Discussions](https://github.com/CzeryGamer/stream-raffly/discussions).
+⭐ **Leave a star** here on GitHub (the *Star* button at the top) – it helps other streamers find it. Share ideas, questions and feedback in [Discussions](https://github.com/CzeryGamer/stream-raffly/discussions).
 
 ---
 
